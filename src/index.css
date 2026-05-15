@@ -1,0 +1,135 @@
+:root {
+  --font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  /* Category Colors (Less Saturated) */
+  --cat-blue: hsl(217, 50%, 60%);
+  /* Social Science / Geography */
+  --cat-yellow: hsl(48, 60%, 55%);
+  /* Maths / History */
+  --cat-pink: hsl(330, 50%, 65%);
+  /* Spanish Vocab / Entertainment */
+  --cat-brown: hsl(38, 40%, 40%);
+  /* Spanish Lit / Arts & Literature */
+  --cat-green: hsl(142, 40%, 50%);
+  /* Natural Science / Science & Nature */
+  --cat-orange: hsl(25, 60%, 55%);
+  /* English / Sports & Hobbies */
+
+  /* Lighter Category Colors for Borders */
+  --cat-blue-light: hsl(217, 70%, 80%);
+  --cat-yellow-light: hsl(48, 80%, 75%);
+  --cat-pink-light: hsl(330, 70%, 85%);
+  --cat-brown-light: hsl(38, 60%, 60%);
+  --cat-green-light: hsl(142, 60%, 70%);
+  --cat-orange-light: hsl(25, 80%, 75%);
+
+  /* Player Colors (Darker versions of category colors) */
+  --player-blue: hsl(217, 60%, 40%);
+  --player-yellow: hsl(48, 70%, 35%);
+  --player-pink: hsl(330, 60%, 45%);
+  --player-brown: hsl(38, 50%, 25%);
+  --player-green: hsl(142, 50%, 30%);
+  --player-orange: hsl(25, 70%, 35%);
+
+  /* Player Border Colors (Even darker) */
+  --player-blue-border: hsl(217, 60%, 25%);
+  --player-yellow-border: hsl(48, 70%, 20%);
+  --player-pink-border: hsl(330, 60%, 30%);
+  --player-brown-border: hsl(38, 50%, 15%);
+  --player-green-border: hsl(142, 50%, 15%);
+  --player-orange-border: hsl(25, 70%, 20%);
+
+  /* Board Colors */
+  --board-bg: rgba(248, 250, 252, 0.9);
+  --hub-color: #cbd5e1;
+  --path-color: rgba(148, 163, 184, 0.6);
+
+  /* App Theme */
+  --bg-color: #0f172a;
+  --text-color: #f1f5f9;
+  --panel-bg: #1e293b;
+  --panel-border: #334155;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding-top: 60px;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  font-weight: 700;
+}
+
+/* Utility classes for colors */
+.bg-blue {
+  background-color: var(--cat-blue);
+}
+
+.bg-yellow {
+  background-color: var(--cat-yellow);
+}
+
+.bg-pink {
+  background-color: var(--cat-pink);
+}
+
+.bg-brown {
+  background-color: var(--cat-brown);
+}
+
+.bg-green {
+  background-color: var(--cat-green);
+}
+
+.bg-orange {
+  background-color: var(--cat-orange);
+}
+
+.text-blue {
+  color: var(--cat-blue);
+}
+
+.text-yellow {
+  color: var(--cat-yellow);
+}
+
+.text-pink {
+  color: var(--cat-pink);
+}
+
+.text-brown {
+  color: var(--cat-brown);
+}
+
+.text-green {
+  color: var(--cat-green);
+}
+
+.text-orange {
+  color: var(--cat-orange);
+}

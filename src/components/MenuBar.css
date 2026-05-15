@@ -1,0 +1,75 @@
+.menu-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: var(--panel-bg);
+  border-bottom: 1px solid var(--panel-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  z-index: 3000;
+  backdrop-filter: blur(10px);
+}
+
+.menu-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  margin: 0;
+  letter-spacing: -0.5px;
+  color: var(--text-color);
+}
+
+.logo-text span {
+  color: var(--cat-orange);
+}
+
+.menu-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.menu-btn {
+  background: transparent;
+  border: 1px solid var(--panel-border);
+  color: var(--text-color);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.menu-btn:hover:not(:disabled) {
+  background: var(--panel-border);
+  border-color: #94a3b8;
+}
+
+.menu-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.menu-btn.save {
+  background: var(--cat-blue);
+  border-color: var(--cat-blue);
+}
+
+.menu-btn.save:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.icon {
+  font-size: 1.1rem;
+}

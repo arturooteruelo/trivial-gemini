@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Qué información aparece en un diccionario para explicar el significado de una palabra?",
+    "respuesta": "En un diccionario aparece cada entrada con sus acepciones"
+  },
+  {
+    "pregunta": "¿Cómo se llama la primera y la última palabra que se definen en cada doble página del diccionario?",
+    "respuesta": "Palabras guía"
+  },
+  {
+    "pregunta": "¿Qué es un glosario?",
+    "respuesta": "Una lista de palabras ordenadas alfabéticamente acompañadas de su significado sobre un ámbito concreto"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las palabras formadas por una sola sílaba?",
+    "respuesta": "Monosílabas"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las palabras formadas por dos sílabas?",
+    "respuesta": "Bisílabas"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las palabras formadas por tres sílabas?",
+    "respuesta": "Trisílabas"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las palabras formadas por más de tres sílabas?",
+    "respuesta": "Polisílabas"
+  },
+  {
+    "pregunta": "¿Qué es el lexema o raíz de una palabra?",
+    "respuesta": "Es la parte de la palabra que no varía"
+  },
+  {
+    "pregunta": "¿Cómo se forman las palabras derivadas?",
+    "respuesta": "Añadiendo prefijos o sufijos a los lexemas"
+  },
+  {
+    "pregunta": "Nombra dos prefijos que indiquen oposición.",
+    "respuesta": "in-, im-, i- o des-"
+  },
+  {
+    "pregunta": "¿Qué significan los sufijos diminutivos?",
+    "respuesta": "Indican un menor tamaño"
+  },
+  {
+    "pregunta": "Nombra dos terminaciones que utilizamos para formar aumentativos.",
+    "respuesta": "-ote, -ota, -azo, -aza, -ón u -ona"
+  },
+  {
+    "pregunta": "¿Qué son las palabras compuestas?",
+    "respuesta": "Son las palabras formadas por dos o más palabras simples"
+  },
+  {
+    "pregunta": "¿Cómo se llama la sílaba que pronunciamos con mayor fuerza de voz en una palabra?",
+    "respuesta": "Sílaba tónica"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las sílabas de una palabra que no son la sílaba tónica?",
+    "respuesta": "Sílabas átonas"
+  },
+  {
+    "pregunta": "¿Qué son las palabras agudas?",
+    "respuesta": "Aquellas en las que la última sílaba es la tónica"
+  },
+  {
+    "pregunta": "¿Qué son las palabras llanas?",
+    "respuesta": "Aquellas en las que la penúltima sílaba es la tónica"
+  },
+  {
+    "pregunta": "¿Qué son las palabras esdrújulas?",
+    "respuesta": "Aquellas en las que la antepenúltima sílaba es la tónica"
+  },
+  {
+    "pregunta": "¿Qué dos géneros puede tener un nombre o sustantivo?",
+    "respuesta": "Masculino o femenino"
+  },
+  {
+    "pregunta": "¿Qué dos números puede tener un nombre o sustantivo?",
+    "respuesta": "Singular o plural"
+  },
+  {
+    "pregunta": "¿Qué designan los nombres propios?",
+    "respuesta": "A una persona, un lugar, una planta o un animal concretos para distinguirlos de otros"
+  },
+  {
+    "pregunta": "¿Qué es un nombre individual?",
+    "respuesta": "El que nombra a un ser u objeto en singular"
+  },
+  {
+    "pregunta": "¿Qué es un nombre colectivo?",
+    "respuesta": "El que nombra, en singular, a un conjunto de seres u objetos"
+  },
+  {
+    "pregunta": "¿Qué expresan los adjetivos?",
+    "respuesta": "Expresan una cualidad del nombre al que acompañan"
+  },
+  {
+    "pregunta": "¿Qué significa que el adjetivo concuerda con el nombre?",
+    "respuesta": "Que tiene el mismo género y número que el nombre al que acompaña"
+  },
+  {
+    "pregunta": "¿Qué es un diptongo?",
+    "respuesta": "Se produce cuando se unen dos vocales en la misma sílaba"
+  },
+  {
+    "pregunta": "¿Qué tipo de vocales pueden formar un diptongo?",
+    "respuesta": "Una vocal abierta (a, e, o) y otra cerrada (i, u), o dos vocales cerradas"
+  },
+  {
+    "pregunta": "¿Qué es un hiato?",
+    "respuesta": "Se produce cuando dos vocales juntas pertenecen a sílabas distintas"
+  },
+  {
+    "pregunta": "¿Cuáles son los artículos determinados?",
+    "respuesta": "el, la, los, las"
+  },
+  {
+    "pregunta": "¿Para qué se utilizan los artículos indeterminados (un, una, unos, unas)?",
+    "respuesta": "Para acompañar a seres y objetos desconocidos"
+  },
+  {
+    "pregunta": "¿Qué indican los determinantes demostrativos?",
+    "respuesta": "Indican la distancia a la que se encuentra la persona que habla del objeto"
+  },
+  {
+    "pregunta": "Nombra los determinantes demostrativos que indican lejanía.",
+    "respuesta": "aquel, aquella, aquellos, aquellas"
+  },
+  {
+    "pregunta": "¿Qué signo de puntuación indica una pausa larga para señalar el final de una oración o párrafo?",
+    "respuesta": "El punto"
+  },
+  {
+    "pregunta": "¿Qué signo ortográfico se utiliza para separar las palabras de una enumeración?",
+    "respuesta": "La coma"
+  },
+  {
+    "pregunta": "¿Para qué se utiliza el punto y coma (;)?",
+    "respuesta": "Para separar oraciones cuyo significado está relacionado"
+  },
+  {
+    "pregunta": "¿Qué indican los determinantes posesivos?",
+    "respuesta": "Acompañan al nombre e indican a quién o quiénes pertenece algo"
+  },
+  {
+    "pregunta": "¿Qué expresan los determinantes numerales cardinales?",
+    "respuesta": "Expresan cantidad exacta, como uno, dos, tres..."
+  },
+  {
+    "pregunta": "¿Qué indican los numerales ordinales como primero o cuarto?",
+    "respuesta": "Expresan orden"
+  },
+  {
+    "pregunta": "¿Para qué se utilizan los dos puntos (:) en una carta?",
+    "respuesta": "Detrás del saludo inicial para indicar el inicio de la carta"
+  },
+  {
+    "pregunta": "¿Qué signo de puntuación indica que una oración está incompleta?",
+    "respuesta": "Los puntos suspensivos"
+  },
+  {
+    "pregunta": "¿Para qué sirven las comillas («»)?",
+    "respuesta": "Para reproducir pensamientos exactos, destacar una palabra extranjera o los títulos de obras"
+  },
+  {
+    "pregunta": "¿Qué tipo de palabras sustituyen al nombre en una oración?",
+    "respuesta": "Los pronombres personales"
+  },
+  {
+    "pregunta": "¿Cuáles son los pronombres personales de la primera persona?",
+    "respuesta": "yo, nosotros, nosotras"
+  },
+  {
+    "pregunta": "¿Qué signo ortográfico se utiliza para separar las sílabas de una palabra cuando no cabe a final de línea?",
+    "respuesta": "El guion (-)"
+  },
+  {
+    "pregunta": "¿Para qué sirve la raya (—) en un relato?",
+    "respuesta": "Para introducir los diálogos de los personajes"
+  },
+  {
+    "pregunta": "¿Qué es el verbo?",
+    "respuesta": "Es la palabra que indica acción o estado"
+  },
+  {
+    "pregunta": "¿Cuáles son las tres formas no personales del verbo?",
+    "respuesta": "El infinitivo, el gerundio y el participio"
+  },
+  {
+    "pregunta": "¿En qué consisten los verbos de la primera conjugación?",
+    "respuesta": "Son los terminados en -ar"
+  },
+  {
+    "pregunta": "¿Qué expresan los adverbios?",
+    "respuesta": "Expresan diferentes circunstancias: de lugar, tiempo, cantidad o modo"
+  },
+  {
+    "pregunta": "¿Para qué sirven las conjunciones como 'y', 'e', 'ni', 'o', 'pero'?",
+    "respuesta": "Son palabras invariables que sirven para unir palabras y oraciones"
+  }
+]

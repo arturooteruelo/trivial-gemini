@@ -1,0 +1,7 @@
+Hello.
+I want to build a Trivial game (quiz game) to play with my kids.
+I want to play anywhere, so a web app, maybe with React, will be nice.
+It will have a board (example image in documentation/trivial_trivial_family_board.webp), up to 6 players.
+It will have 6 categories of questions separated into Kids (Easy and Hard) and Adults; for kids the categories are: (Blue: Social Science, Yellow: Maths, Pink: Spanish Vocabulary, Brown: Spanish Literature, Green: Natural Science, Orange: English), for adults: (Blue: Geography, Yellow: History, Pink: Entertaiment, Brown: Arts and Literature, Green: Science and Nature, Orange: Sports and hobbies).
+I will put the questions and answers in json files, as an example: "cat_blue_2.json (easy blue for kids), cat_blue_4.json (hard blue for kids) and cat_blue_99.json (blue for adults).
+Lets start with the basic board design, and UI for players.

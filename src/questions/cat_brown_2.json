@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Qué letras del abecedario son las vocales?",
+    "respuesta": "a, e, i, o, u"
+  },
+  {
+    "pregunta": "¿En qué nos tenemos que fijar para ordenar palabras alfabéticamente?",
+    "respuesta": "En su letra inicial"
+  },
+  {
+    "pregunta": "¿Qué forman las letras cuando se unen?",
+    "respuesta": "Sílabas"
+  },
+  {
+    "pregunta": "¿Qué forman las sílabas cuando se unen?",
+    "respuesta": "Palabras"
+  },
+  {
+    "pregunta": "¿Qué forman las palabras cuando se unen y tienen sentido?",
+    "respuesta": "Oraciones"
+  },
+  {
+    "pregunta": "¿Qué signo utilizamos al final de una línea cuando una palabra no cabe entera?",
+    "respuesta": "El guion (-)"
+  },
+  {
+    "pregunta": "¿Podemos poner el guion en cualquier sitio de una palabra al final de la línea?",
+    "respuesta": "No, solo puede separar sílabas"
+  },
+  {
+    "pregunta": "¿Qué son las palabras sinónimas?",
+    "respuesta": "Las palabras que tienen un significado igual o parecido"
+  },
+  {
+    "pregunta": "Dime un sinónimo de la palabra 'coche'.",
+    "respuesta": "Automóvil"
+  },
+  {
+    "pregunta": "¿Qué son las palabras antónimas?",
+    "respuesta": "Las palabras que tienen significados contrarios"
+  },
+  {
+    "pregunta": "¿Cuál es el antónimo de la palabra 'tranquilo'?",
+    "respuesta": "Intranquilo"
+  },
+  {
+    "pregunta": "¿Cuál es el antónimo de la palabra 'ordenada'?",
+    "respuesta": "Desordenada"
+  },
+  {
+    "pregunta": "¿Cuál es el antónimo de 'limpio'?",
+    "respuesta": "Sucio"
+  },
+  {
+    "pregunta": "¿Cuál es el antónimo de 'fácil'?",
+    "respuesta": "Difícil"
+  },
+  {
+    "pregunta": "¿Con qué letras se escriben las palabras si queremos que suenen igual que ca, co, cu pero con la E y la I?",
+    "respuesta": "Con que, qui"
+  },
+  {
+    "pregunta": "¿Cómo se escribe la palabra 'queso', con C o con QU?",
+    "respuesta": "Con qu"
+  },
+  {
+    "pregunta": "¿Qué letras usamos para que suene suave igual que za, zo, zu pero con la E y la I?",
+    "respuesta": "ce, ci"
+  },
+  {
+    "pregunta": "¿Con qué letra se escribe la palabra 'zanahoria'?",
+    "respuesta": "Con z"
+  },
+  {
+    "pregunta": "¿Qué signo se añade encima de la U en palabras como 'cigüeña' o 'pingüino' para que suene?",
+    "respuesta": "La diéresis (dos puntitos)"
+  },
+  {
+    "pregunta": "¿Qué letra se escribe siempre antes de P y B?",
+    "respuesta": "La letra m"
+  },
+  {
+    "pregunta": "¿Cómo se escribe el plural de la palabra 'ciudad'?",
+    "respuesta": "Ciudades"
+  },
+  {
+    "pregunta": "¿Cómo se escribe el plural de la palabra 'feliz'?",
+    "respuesta": "Felices"
+  },
+  {
+    "pregunta": "Si el plural de una palabra termina en '-ces' (como 'actrices'), ¿en qué letra termina su singular?",
+    "respuesta": "En z (actriz)"
+  },
+  {
+    "pregunta": "Si el plural de una palabra termina en '-des' (como 'cantidades'), ¿en qué letra termina su singular?",
+    "respuesta": "En d (cantidad)"
+  },
+  {
+    "pregunta": "¿Qué signos utilizamos al principio y al final de una oración cuando queremos preguntar?",
+    "respuesta": "Los signos de interrogación"
+  },
+  {
+    "pregunta": "¿Qué signos utilizamos cuando queremos expresar sorpresa, alegría o susto?",
+    "respuesta": "Los signos de exclamación"
+  },
+  {
+    "pregunta": "¿Cómo se llaman los nombres que nombran a una sola persona, animal o cosa, como 'jugador'?",
+    "respuesta": "Nombres individuales"
+  },
+  {
+    "pregunta": "¿Cómo se llaman los nombres que, estando en singular, nombran a un grupo, como 'equipo' o 'rebaño'?",
+    "respuesta": "Nombres colectivos"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre colectivo para un grupo de ovejas?",
+    "respuesta": "Rebaño"
+  },
+  {
+    "pregunta": "¿Qué son las palabras polisémicas?",
+    "respuesta": "Las palabras que tienen varios significados, según la situación en que se utilicen"
+  },
+  {
+    "pregunta": "Nombra una palabra polisémica que sirva para sentarse en el parque y también sea un grupo de peces.",
+    "respuesta": "Banco"
+  },
+  {
+    "pregunta": "¿Qué tipo de palabras son el, la, los, las, un, una, unos, unas?",
+    "respuesta": "Artículos"
+  },
+  {
+    "pregunta": "¿Qué nos indica el adjetivo?",
+    "respuesta": "Acompaña al nombre y nos indica alguna cualidad de este"
+  },
+  {
+    "pregunta": "En la frase 'El tiburón blanco', ¿cuál es el adjetivo?",
+    "respuesta": "blanco"
+  },
+  {
+    "pregunta": "¿Con qué terminaciones formamos los diminutivos para indicar menor tamaño?",
+    "respuesta": "Con -ito, -ita, -illo o -illa"
+  },
+  {
+    "pregunta": "¿Con qué terminaciones formamos los aumentativos para indicar mayor tamaño?",
+    "respuesta": "Con -azo, -aza, -ote, -ota, -ón, -ona"
+  },
+  {
+    "pregunta": "¿Qué tipo de palabras son 'mi', 'tu' y 'su'?",
+    "respuesta": "Determinantes posesivos"
+  },
+  {
+    "pregunta": "¿Qué tipo de palabras indican cantidad y acompañan al nombre, como 'tres' o 'veinte'?",
+    "respuesta": "Determinantes numerales"
+  },
+  {
+    "pregunta": "¿Qué tipo de palabras nos indican la distancia a la que está algo, como 'este', 'ese' o 'aquel'?",
+    "respuesta": "Determinantes demostrativos"
+  },
+  {
+    "pregunta": "¿Qué nombre recibe el grupo de palabras que tienen un significado común, como 'manzana, fresa y plátano'?",
+    "respuesta": "Campo semántico"
+  },
+  {
+    "pregunta": "¿Cómo escribimos la palabra 'por qué' cuando sirve para hacer una pregunta?",
+    "respuesta": "Separado y con tilde en la e"
+  },
+  {
+    "pregunta": "¿Cómo escribimos la palabra 'porque' cuando sirve para responder?",
+    "respuesta": "Junto y sin tilde"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las palabras que sustituyen a los nombres, como 'yo, tú, él, ella'?",
+    "respuesta": "Pronombres personales"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las palabras que se forman a partir de otras, como 'panadero' a partir de 'pan'?",
+    "respuesta": "Palabras derivadas"
+  },
+  {
+    "pregunta": "¿Qué signo sirve para separar las palabras de una lista o de una enumeración?",
+    "respuesta": "La coma"
+  },
+  {
+    "pregunta": "¿Qué tipo de palabras expresan acciones, como 'comer' o 'jugar'?",
+    "respuesta": "Los verbos"
+  },
+  {
+    "pregunta": "Si la acción ya ha sucedido antes, ¿en qué tiempo verbal está el verbo?",
+    "respuesta": "En pasado"
+  },
+  {
+    "pregunta": "Si la acción está sucediendo ahora, ¿en qué tiempo verbal está el verbo?",
+    "respuesta": "En presente"
+  },
+  {
+    "pregunta": "¿Cuáles son las dos partes principales de una oración?",
+    "respuesta": "El sujeto y el predicado"
+  },
+  {
+    "pregunta": "¿Qué parte de la oración indica quién realiza la acción o de quién se dice algo?",
+    "respuesta": "El sujeto"
+  }
+]

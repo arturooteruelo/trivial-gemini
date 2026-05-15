@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Qué es un poema?",
+    "respuesta": "Un texto que expresa con ritmo y bonitas palabras lo que se siente con el corazón"
+  },
+  {
+    "pregunta": "¿Qué es un verso?",
+    "respuesta": "Cada una de las líneas de un poema"
+  },
+  {
+    "pregunta": "¿Qué es la rima?",
+    "respuesta": "La repetición total o parcial de sonidos al final de dos o más versos"
+  },
+  {
+    "pregunta": "¿Qué es un eslogan publicitario?",
+    "respuesta": "Una frase corta y pegadiza que se recuerda con facilidad"
+  },
+  {
+    "pregunta": "¿Qué palabra se usa en las lecturas para nombrar a una persona que realiza una acción extraordinaria por los demás?",
+    "respuesta": "Héroe o heroína"
+  },
+  {
+    "pregunta": "¿Qué nombre recibe el título en grande que resume una noticia periodística?",
+    "respuesta": "Titular"
+  },
+  {
+    "pregunta": "¿Qué tipo de comunicación escrita enviamos a través del correo postal en un sobre?",
+    "respuesta": "La carta"
+  },
+  {
+    "pregunta": "¿Qué son las fórmulas de cortesía?",
+    "respuesta": "Expresiones o actos que demuestran respeto, como 'por favor', 'perdón' o 'gracias'"
+  },
+  {
+    "pregunta": "¿Qué son las reglas de un juego?",
+    "respuesta": "Las normas o instrucciones que deben cumplirse porque así se ha acordado"
+  },
+  {
+    "pregunta": "¿Quién es el árbitro en un juego?",
+    "respuesta": "La persona encargada de hacer cumplir las reglas de un juego o competición"
+  },
+  {
+    "pregunta": "Adivina: 'Empiezo cabeza abajo, termino cabeza arriba, y tan solo preguntar es mi trabajo'.",
+    "respuesta": "Los signos de interrogación"
+  },
+  {
+    "pregunta": "¿Qué es un cómic?",
+    "respuesta": "Una serie o secuencia de viñetas con textos breves que cuentan una historia"
+  },
+  {
+    "pregunta": "En un cómic, ¿qué es una viñeta?",
+    "respuesta": "Cada uno de los recuadros con los dibujos de la historia"
+  },
+  {
+    "pregunta": "En un cómic, ¿qué es un bocadillo?",
+    "respuesta": "El espacio que contiene las palabras o los pensamientos de un personaje"
+  },
+  {
+    "pregunta": "En un cómic, ¿qué es una cartela?",
+    "respuesta": "El recuadro que contiene información del narrador para entender la historia"
+  },
+  {
+    "pregunta": "¿Qué es un refrán?",
+    "respuesta": "Una expresión popular que no varía y transmite una enseñanza o un consejo"
+  },
+  {
+    "pregunta": "Completa este refrán: 'A mal tiempo...'",
+    "respuesta": "...buena cara"
+  },
+  {
+    "pregunta": "Completa este refrán: 'En boca cerrada...'",
+    "respuesta": "...no entran moscas"
+  },
+  {
+    "pregunta": "Completa este refrán: 'Un grano no hace granero...'",
+    "respuesta": "...pero ayuda al compañero"
+  },
+  {
+    "pregunta": "¿Qué es el teatro de títeres?",
+    "respuesta": "La representación de una historia a cargo de marionetas movidas por personas"
+  },
+  {
+    "pregunta": "En el teatro de títeres, ¿quiénes hacen las voces de los personajes?",
+    "respuesta": "Las personas que mueven las marionetas e imitan las voces"
+  },
+  {
+    "pregunta": "¿Cómo se llama el lugar donde se representa una obra de teatro?",
+    "respuesta": "El escenario"
+  },
+  {
+    "pregunta": "¿Qué contiene el guion de una obra de teatro?",
+    "respuesta": "Los diálogos de los personajes y las indicaciones de lo que pasa en el escenario"
+  },
+  {
+    "pregunta": "¿Para qué sirven las indicaciones en un guion teatral?",
+    "respuesta": "Para saber lo que hacen los personajes o lo que pasa en el escenario"
+  },
+  {
+    "pregunta": "¿Qué son las frases hechas?",
+    "respuesta": "Son expresiones fijas que se utilizan con un significado figurado, diferente al real"
+  },
+  {
+    "pregunta": "¿Qué significa la frase hecha 'Tirar la toalla'?",
+    "respuesta": "Rendirse"
+  },
+  {
+    "pregunta": "¿Qué significa la frase hecha 'Meter la pata'?",
+    "respuesta": "Equivocarse"
+  },
+  {
+    "pregunta": "¿Qué significa la frase hecha 'Hablar por los codos'?",
+    "respuesta": "Hablar mucho"
+  },
+  {
+    "pregunta": "¿Qué significa la frase hecha 'Estar en las nubes'?",
+    "respuesta": "Estar distraído"
+  },
+  {
+    "pregunta": "Completa esta frase hecha: 'Tomar el...'",
+    "respuesta": "...pelo"
+  },
+  {
+    "pregunta": "Completa esta frase hecha: 'Hacer el...'",
+    "respuesta": "...ganso"
+  },
+  {
+    "pregunta": "Completa esta frase hecha: 'Dejar...'",
+    "respuesta": "...plantado"
+  },
+  {
+    "pregunta": "Completa esta frase hecha: 'Estar hasta el...'",
+    "respuesta": "...gorro"
+  },
+  {
+    "pregunta": "Completa esta frase hecha: 'Echar una...'",
+    "respuesta": "...mano"
+  },
+  {
+    "pregunta": "Completa esta frase hecha: 'Ver las...'",
+    "respuesta": "...estrellas"
+  },
+  {
+    "pregunta": "¿Qué tipo de texto utilizamos para opinar, dando los motivos a favor y en contra de algo?",
+    "respuesta": "El texto argumentativo"
+  },
+  {
+    "pregunta": "¿Cuáles son las partes principales de un texto argumentativo?",
+    "respuesta": "Introducción (idea inicial), argumentos y conclusión"
+  },
+  {
+    "pregunta": "¿Qué tipo de texto utilizamos para escribir nuestras vivencias de cada día anotando la fecha?",
+    "respuesta": "El diario"
+  },
+  {
+    "pregunta": "Adivina: 'Todo lo lleva delante, los colmillos para la lucha y la trompa para la ducha'.",
+    "respuesta": "El elefante"
+  },
+  {
+    "pregunta": "Adivina: 'Mis patas largas, mi pico largo, y hago mi casa en el campanario'.",
+    "respuesta": "La cigüeña"
+  },
+  {
+    "pregunta": "Adivina: '¿Quieres té? ¡Pues toma té! ¿Sabes tú qué fruto es?'",
+    "respuesta": "El tomate"
+  },
+  {
+    "pregunta": "Adivina: 'Estoy en medio del río y no me mojo ni tengo frío. ¿Qué soy?'",
+    "respuesta": "La letra i"
+  },
+  {
+    "pregunta": "Adivina: 'Me lo como, me lo como, aunque sea sin ton ni son. Sin piel y sin pelusilla es el...'",
+    "respuesta": "Melocotón"
+  },
+  {
+    "pregunta": "Adivina: 'Es tan buena que es santa. Más que de noche, de día. Por dentro sonrosada. Balón verde es la...'",
+    "respuesta": "Sandía"
+  },
+  {
+    "pregunta": "¿Qué son las onomatopeyas?",
+    "respuesta": "Palabras que imitan sonidos de la naturaleza, de personas, de animales o de objetos"
+  },
+  {
+    "pregunta": "Si en un texto leemos la onomatopeya '¡Cri, cri!', ¿qué sonido se está imitando?",
+    "respuesta": "El sonido de un grillo"
+  },
+  {
+    "pregunta": "Si leemos la onomatopeya '¡Achís!', ¿qué sonido se está imitando?",
+    "respuesta": "Un estornudo"
+  },
+  {
+    "pregunta": "¿Qué tipo de texto sirve para explicar en qué consiste algo para que otros lo comprendan?",
+    "respuesta": "El texto expositivo"
+  },
+  {
+    "pregunta": "¿Cuáles de estas palabras riman en un poema: 'amor y dolor' o 'vivir y jugar'?",
+    "respuesta": "Amor y dolor"
+  },
+  {
+    "pregunta": "¿Cómo llamamos a los libros que tienen el texto acompañado de dibujos grandes e importantes para descubrir la historia?",
+    "respuesta": "Álbumes ilustrados"
+  }
+]

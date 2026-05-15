@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Cuáles son las tres partes principales del cuerpo humano?",
+    "respuesta": "Cabeza, tronco y extremidades (Head, trunk and limbs)"
+  },
+  {
+    "pregunta": "¿Qué estructura forman los huesos (bones) en nuestro cuerpo?",
+    "respuesta": "El esqueleto (The skeleton)"
+  },
+  {
+    "pregunta": "¿Cómo son los huesos (bones): duros o flexibles?",
+    "respuesta": "Son duros (Hard)"
+  },
+  {
+    "pregunta": "¿Qué parte del cuerpo conecta los huesos y nos ayuda a movernos?",
+    "respuesta": "Las articulaciones (The joints)"
+  },
+  {
+    "pregunta": "Nombra tres articulaciones (joints) del cuerpo.",
+    "respuesta": "Hombro (shoulder), codo (elbow), rodilla (knee), muñeca (wrist) o tobillo (ankle)"
+  },
+  {
+    "pregunta": "¿Qué cubren los músculos (muscles) en nuestro cuerpo?",
+    "respuesta": "Los huesos (The bones)"
+  },
+  {
+    "pregunta": "Nombra dos músculos del cuerpo humano.",
+    "respuesta": "Pectorales, bíceps, abdominales, tríceps, glúteos o gemelos (calf)"
+  },
+  {
+    "pregunta": "¿Qué sistema del cuerpo procesa la comida para obtener nutrientes?",
+    "respuesta": "El sistema digestivo (The digestive system)"
+  },
+  {
+    "pregunta": "¿Qué sistema elimina lo que el cuerpo no necesita?",
+    "respuesta": "El sistema excretor (The excretory system)"
+  },
+  {
+    "pregunta": "¿Qué sistema transporta el oxígeno y los nutrientes por todo el cuerpo?",
+    "respuesta": "El sistema circulatorio (The circulatory system)"
+  },
+  {
+    "pregunta": "¿Qué sistema obtiene el oxígeno del aire para pasarlo a la sangre?",
+    "respuesta": "El sistema respiratorio (The respiratory system)"
+  },
+  {
+    "pregunta": "¿Cuáles son los cinco sentidos (senses)?",
+    "respuesta": "Vista (sight), oído (hearing), tacto (touch), gusto (taste) y olfato (smell)"
+  },
+  {
+    "pregunta": "Nombra tres órganos de los sentidos (sense organs).",
+    "respuesta": "Ojos (eyes), oídos (ears), piel (skin), boca (mouth) o nariz (nose)"
+  },
+  {
+    "pregunta": "¿Cuántas comidas al día debemos hacer para estar sanos?",
+    "respuesta": "Cinco comidas (5 times a day)"
+  },
+  {
+    "pregunta": "¿Qué mineral muy bueno para los huesos y dientes nos aportan los lácteos (dairy products)?",
+    "respuesta": "Calcio (Calcium)"
+  },
+  {
+    "pregunta": "¿Qué nutrientes saludables nos aportan las frutas y verduras?",
+    "respuesta": "Vitaminas (Vitamins)"
+  },
+  {
+    "pregunta": "¿Qué nutrientes nos aportan la carne, el pescado y los huevos?",
+    "respuesta": "Proteínas (Proteins)"
+  },
+  {
+    "pregunta": "¿Qué nos aportan los cereales (grains) para poder movernos y jugar?",
+    "respuesta": "Energía (Energy)"
+  },
+  {
+    "pregunta": "¿Cómo se llaman los animales que tienen huesos y columna vertebral (backbone)?",
+    "respuesta": "Vertebrados (Vertebrates)"
+  },
+  {
+    "pregunta": "Nombra los cinco grupos de animales vertebrados.",
+    "respuesta": "Mamíferos, aves, reptiles, anfibios y peces"
+  },
+  {
+    "pregunta": "¿Cómo se llaman los animales que NO tienen esqueleto?",
+    "respuesta": "Invertebrados (Invertebrates)"
+  },
+  {
+    "pregunta": "¿Qué tienen algunos invertebrados, como el cangrejo o el caracol, para proteger su cuerpo?",
+    "respuesta": "Una concha o caparazón (A shell)"
+  },
+  {
+    "pregunta": "¿Cómo llamamos a los animales que nacen de huevos (lay eggs)?",
+    "respuesta": "Ovíparos (Oviparous)"
+  },
+  {
+    "pregunta": "¿De qué está cubierto el cuerpo de las aves (birds)?",
+    "respuesta": "De plumas (Feathers)"
+  },
+  {
+    "pregunta": "¿Por dónde respiran las aves?",
+    "respuesta": "Por pulmones (Lungs)"
+  },
+  {
+    "pregunta": "¿De qué está cubierto el cuerpo de los peces (fish)?",
+    "respuesta": "De escamas (Scales)"
+  },
+  {
+    "pregunta": "¿Por dónde respiran los peces bajo el agua?",
+    "respuesta": "Por branquias (Gills)"
+  },
+  {
+    "pregunta": "¿Qué partes de su cuerpo usan los peces para nadar?",
+    "respuesta": "Las aletas (Fins)"
+  },
+  {
+    "pregunta": "¿Por dónde respiran los anfibios (amphibians) adultos?",
+    "respuesta": "Por los pulmones y por su piel (Lungs and skin)"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las crías de los anfibios cuando aún viven en el agua?",
+    "respuesta": "Renacuajos (Tadpoles)"
+  },
+  {
+    "pregunta": "Nombra dos animales que sean reptiles.",
+    "respuesta": "Serpiente, cocodrilo, tortuga o camaleón"
+  },
+  {
+    "pregunta": "¿Qué reptil tiene su cuerpo protegido por un duro caparazón (shell)?",
+    "respuesta": "La tortuga (Tortoise)"
+  },
+  {
+    "pregunta": "¿Cómo llamamos a los animales que se alimentan de plantas?",
+    "respuesta": "Herbívoros (Herbivores)"
+  },
+  {
+    "pregunta": "¿Cómo llamamos a los animales que se alimentan de otros animales?",
+    "respuesta": "Carnívoros (Carnivores)"
+  },
+  {
+    "pregunta": "¿Qué técnica usan algunos animales para esconderse confundiendo sus colores con el paisaje?",
+    "respuesta": "El camuflaje (Camouflage)"
+  },
+  {
+    "pregunta": "En la reproducción de las plantas, ¿qué parte forman los pétalos (petals)?",
+    "respuesta": "La corola (The corolla)"
+  },
+  {
+    "pregunta": "¿Qué parte de la flor forman los sépalos (sepals) verdes?",
+    "respuesta": "El cáliz (The calyx)"
+  },
+  {
+    "pregunta": "¿En qué se transforma el pistilo (pistil) de una flor al crecer?",
+    "respuesta": "En el fruto (The fruit)"
+  },
+  {
+    "pregunta": "¿Qué hay dentro del fruto que permite que crezca una nueva planta?",
+    "respuesta": "Las semillas (Seeds)"
+  },
+  {
+    "pregunta": "¿Cuáles son las Tres Erres del cuidado del medio ambiente?",
+    "respuesta": "Reducir, reciclar y reutilizar"
+  },
+  {
+    "pregunta": "¿En qué color de contenedor reciclamos el papel y el cartón?",
+    "respuesta": "En el contenedor azul"
+  },
+  {
+    "pregunta": "¿En qué contenedor reciclamos el plástico y los envases?",
+    "respuesta": "En el contenedor amarillo"
+  },
+  {
+    "pregunta": "¿En qué contenedor depositamos los objetos de vidrio?",
+    "respuesta": "En el contenedor verde"
+  },
+  {
+    "pregunta": "¿Qué tipo de residuos se tiran en el contenedor gris o marrón?",
+    "respuesta": "Los productos orgánicos o restos de comida"
+  },
+  {
+    "pregunta": "¿A qué profesional debemos avisar si encontramos un animal salvaje herido en el bosque?",
+    "respuesta": "Al guardabosques o guarda forestal"
+  },
+  {
+    "pregunta": "¿Cómo se llama la profesión dedicada a cuidar de la salud y curar a los animales?",
+    "respuesta": "Veterinario o veterinaria"
+  },
+  {
+    "pregunta": "¿Qué profesión implica viajar al espacio exterior?",
+    "respuesta": "Astronauta"
+  },
+  {
+    "pregunta": "¿Qué palabra usamos para referirnos al conjunto de plantas de un espacio natural?",
+    "respuesta": "Flora"
+  },
+  {
+    "pregunta": "¿Qué palabra usamos para referirnos al conjunto de animales de un espacio natural?",
+    "respuesta": "Fauna"
+  },
+  {
+    "pregunta": "¿Qué significa que un envase o producto es 'desechable'?",
+    "respuesta": "Que se usa una vez y se tira"
+  }
+]

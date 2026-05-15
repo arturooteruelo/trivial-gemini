@@ -1,0 +1,111 @@
+.dice-container {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+  background-color: var(--panel-bg);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 2px solid var(--panel-border);
+}
+
+.dice {
+  width: 72px;
+  height: 72px;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2), inset 0 0 10px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.1s;
+}
+
+.dice:active {
+  transform: scale(0.95);
+}
+
+.dice.rolling {
+  animation: shake 0.3s linear infinite;
+}
+
+.dice-face {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  width: 100%;
+  height: 100%;
+  padding: 14px;
+  gap: 4px;
+}
+
+.dot {
+  display: block;
+  width: 14px;
+  height: 14px;
+  background-color: #333;
+  border-radius: 50%;
+  align-self: center;
+  justify-self: center;
+}
+
+/* Dice layouts */
+.dice-1 .dot:nth-child(1) { grid-column: 2; grid-row: 2; }
+
+.dice-2 .dot:nth-child(1) { grid-column: 1; grid-row: 3; }
+.dice-2 .dot:nth-child(2) { grid-column: 3; grid-row: 1; }
+
+.dice-3 .dot:nth-child(1) { grid-column: 1; grid-row: 3; }
+.dice-3 .dot:nth-child(2) { grid-column: 2; grid-row: 2; }
+.dice-3 .dot:nth-child(3) { grid-column: 3; grid-row: 1; }
+
+.dice-4 .dot:nth-child(1) { grid-column: 1; grid-row: 1; }
+.dice-4 .dot:nth-child(2) { grid-column: 3; grid-row: 1; }
+.dice-4 .dot:nth-child(3) { grid-column: 1; grid-row: 3; }
+.dice-4 .dot:nth-child(4) { grid-column: 3; grid-row: 3; }
+
+.dice-5 .dot:nth-child(1) { grid-column: 1; grid-row: 1; }
+.dice-5 .dot:nth-child(2) { grid-column: 3; grid-row: 1; }
+.dice-5 .dot:nth-child(3) { grid-column: 2; grid-row: 2; }
+.dice-5 .dot:nth-child(4) { grid-column: 1; grid-row: 3; }
+.dice-5 .dot:nth-child(5) { grid-column: 3; grid-row: 3; }
+
+.dice-6 .dot:nth-child(1) { grid-column: 1; grid-row: 1; }
+.dice-6 .dot:nth-child(2) { grid-column: 3; grid-row: 1; }
+.dice-6 .dot:nth-child(3) { grid-column: 1; grid-row: 2; }
+.dice-6 .dot:nth-child(4) { grid-column: 3; grid-row: 2; }
+.dice-6 .dot:nth-child(5) { grid-column: 1; grid-row: 3; }
+.dice-6 .dot:nth-child(6) { grid-column: 3; grid-row: 3; }
+
+.roll-btn {
+  padding: 0.6rem 1.2rem;
+  background-color: var(--cat-blue);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.roll-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.roll-btn:disabled {
+  background-color: var(--path-color);
+  cursor: not-allowed;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(15deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-15deg); }
+  100% { transform: rotate(0deg); }
+}

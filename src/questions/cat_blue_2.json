@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Cuánto es la suma de 10 + 10 + 10 + 7 + 2?",
+    "respuesta": "39"
+  },
+  {
+    "pregunta": "¿Cuánto es 10 + 10 + 10 + 10 + 5 + 3?",
+    "respuesta": "48"
+  },
+  {
+    "pregunta": "¿Cuánto es 10 + 10 + 10 + 10 + 10 + 2 + 3 + 4?",
+    "respuesta": "59"
+  },
+  {
+    "pregunta": "¿Cuánto es 43 + 36?",
+    "respuesta": "79"
+  },
+  {
+    "pregunta": "¿Cuánto es 23 + 2 + 63?",
+    "respuesta": "88"
+  },
+  {
+    "pregunta": "¿Cuánto es 7 + 51?",
+    "respuesta": "58"
+  },
+  {
+    "pregunta": "¿Cuánto es 23 + 16?",
+    "respuesta": "39"
+  },
+  {
+    "pregunta": "¿Cuánto es 33 + 14?",
+    "respuesta": "47"
+  },
+  {
+    "pregunta": "¿Cuánto es 59 - 37?",
+    "respuesta": "22"
+  },
+  {
+    "pregunta": "¿Cuánto es 45 + 8 + 29?",
+    "respuesta": "82"
+  },
+  {
+    "pregunta": "¿Cuánto es 37 + 19 + 23?",
+    "respuesta": "79"
+  },
+  {
+    "pregunta": "¿Cuánto es 45 + 6 + 39?",
+    "respuesta": "90"
+  },
+  {
+    "pregunta": "Ana ha recogido 48 manzanas y su hermano 23. ¿Cuántas manzanas ha recogido Ana más que su hermano?",
+    "respuesta": "25"
+  },
+  {
+    "pregunta": "¿Cuánto es 67 - 14?",
+    "respuesta": "53"
+  },
+  {
+    "pregunta": "¿Cuánto es 68 + 16?",
+    "respuesta": "84"
+  },
+  {
+    "pregunta": "¿Cuánto es 33 + 19?",
+    "respuesta": "52"
+  },
+  {
+    "pregunta": "¿Cuánto es 47 + 29?",
+    "respuesta": "76"
+  },
+  {
+    "pregunta": "¿Cuánto es 19 + 19?",
+    "respuesta": "38"
+  },
+  {
+    "pregunta": "¿Cuánto es 100 + 114?",
+    "respuesta": "214"
+  },
+  {
+    "pregunta": "¿Cuánto es 211 + 310?",
+    "respuesta": "521"
+  },
+  {
+    "pregunta": "¿Cuánto es 423 + 144?",
+    "respuesta": "567"
+  },
+  {
+    "pregunta": "¿Cuánto es 100 + 326?",
+    "respuesta": "426"
+  },
+  {
+    "pregunta": "¿Cuánto es 599 - 500?",
+    "respuesta": "99"
+  },
+  {
+    "pregunta": "¿Cuánto es 687 - 336?",
+    "respuesta": "351"
+  },
+  {
+    "pregunta": "¿A qué número equivale la descomposición 900 + 0 + 9?",
+    "respuesta": "909"
+  },
+  {
+    "pregunta": "¿Cuánto es 6 decenas y 3 unidades menos 3 decenas y 5 unidades?",
+    "respuesta": "28"
+  },
+  {
+    "pregunta": "¿Cuánto es 279 + 586?",
+    "respuesta": "865"
+  },
+  {
+    "pregunta": "¿Cuánto es 387 + 492?",
+    "respuesta": "879"
+  },
+  {
+    "pregunta": "¿Cuánto es 8 decenas y 0 unidades menos 5 decenas y 4 unidades?",
+    "respuesta": "26"
+  },
+  {
+    "pregunta": "¿Cuánto es 572 + 228?",
+    "respuesta": "800"
+  },
+  {
+    "pregunta": "¿Cuánto es 6 + 4?",
+    "respuesta": "10"
+  },
+  {
+    "pregunta": "¿Cuánto es la resta de 400 menos 122?",
+    "respuesta": "278"
+  },
+  {
+    "pregunta": "¿Cuánto es la resta de 832 menos 383?",
+    "respuesta": "449"
+  },
+  {
+    "pregunta": "¿Cuánto es la resta de 726 menos 429?",
+    "respuesta": "297"
+  },
+  {
+    "pregunta": "¿Cuánto es la resta de 136 menos 109?",
+    "respuesta": "27"
+  },
+  {
+    "pregunta": "¿Cuánto es 723 - 355?",
+    "respuesta": "368"
+  },
+  {
+    "pregunta": "¿Cuánto es 400 - 365?",
+    "respuesta": "35"
+  },
+  {
+    "pregunta": "¿Cuánto es 220 + 145?",
+    "respuesta": "365"
+  },
+  {
+    "pregunta": "¿Cuánto es 220 - 145?",
+    "respuesta": "75"
+  },
+  {
+    "pregunta": "¿Cuánto es 2 x 8?",
+    "respuesta": "16"
+  },
+  {
+    "pregunta": "¿Cuánto es 5 x 2?",
+    "respuesta": "10"
+  },
+  {
+    "pregunta": "¿Cuánto es 2 x 4?",
+    "respuesta": "8"
+  },
+  {
+    "pregunta": "¿Cuánto es 2 x 10?",
+    "respuesta": "20"
+  },
+  {
+    "pregunta": "¿Cómo se expresa en forma de multiplicación la suma 3 + 3 + 3 + 3 + 3?",
+    "respuesta": "3 x 5"
+  },
+  {
+    "pregunta": "¿Cuánto es 6 x 3?",
+    "respuesta": "18"
+  },
+  {
+    "pregunta": "¿Cuánto es 6 x 7?",
+    "respuesta": "42"
+  },
+  {
+    "pregunta": "¿Cuánto es 9 x 5?",
+    "respuesta": "45"
+  },
+  {
+    "pregunta": "¿Cuánto es 9 x 8?",
+    "respuesta": "72"
+  },
+  {
+    "pregunta": "¿Cuánto es 11 x 4?",
+    "respuesta": "44"
+  },
+  {
+    "pregunta": "¿Cuánto es 74 x 3?",
+    "respuesta": "222"
+  }
+]

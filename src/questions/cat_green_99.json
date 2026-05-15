@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Qué famoso físico descubrió el concepto de la gravedad?",
+    "respuesta": "Isaac Newton"
+  },
+  {
+    "pregunta": "¿Qué famoso físico británico escribió el libro 'Una breve historia del tiempo'?",
+    "respuesta": "Stephen Hawking"
+  },
+  {
+    "pregunta": "¿En qué país moderno nació Marie Curie?",
+    "respuesta": "Polonia"
+  },
+  {
+    "pregunta": "¿Cuántas vértebras posee la columna del ser humano promedio?",
+    "respuesta": "33 vértebras"
+  },
+  {
+    "pregunta": "¿Qué juramento de ética toman los médicos, nombrado en honor a un médico de la antigua Grecia?",
+    "respuesta": "El juramento hipocrático"
+  },
+  {
+    "pregunta": "¿Cómo se llama la ciencia que estudia los hongos?",
+    "respuesta": "Micología"
+  },
+  {
+    "pregunta": "¿A quién se le atribuye la creación de la World Wide Web (WWW)?",
+    "respuesta": "Tim Berners-Lee"
+  },
+  {
+    "pregunta": "¿Cuál es el planeta más grande de nuestro sistema solar?",
+    "respuesta": "Júpiter"
+  },
+  {
+    "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "respuesta": "La piel"
+  },
+  {
+    "pregunta": "¿Qué gas absorben las plantas de la atmósfera para realizar la fotosíntesis?",
+    "respuesta": "Dióxido de carbono (CO2)"
+  },
+  {
+    "pregunta": "¿Cuántas patas tiene una araña?",
+    "respuesta": "Ocho"
+  },
+  {
+    "pregunta": "¿Cuál es el símbolo químico del agua?",
+    "respuesta": "H2O"
+  },
+  {
+    "pregunta": "¿Qué planeta es conocido como el Planeta Rojo?",
+    "respuesta": "Marte"
+  },
+  {
+    "pregunta": "¿Cuántos huesos hay en el cuerpo de un ser humano adulto?",
+    "respuesta": "206"
+  },
+  {
+    "pregunta": "¿Qué fuerza invisible nos mantiene pegados a la Tierra?",
+    "respuesta": "La gravedad"
+  },
+  {
+    "pregunta": "¿Cómo se llama el centro de un átomo?",
+    "respuesta": "El núcleo"
+  },
+  {
+    "pregunta": "¿Cuál es la sustancia natural más dura que se encuentra en la Tierra?",
+    "respuesta": "El diamante"
+  },
+  {
+    "pregunta": "¿Cuánto tiempo tarda aproximadamente la luz del Sol en llegar a la Tierra?",
+    "respuesta": "8 minutos"
+  },
+  {
+    "pregunta": "¿Cuál es el símbolo químico del oro?",
+    "respuesta": "Au"
+  },
+  {
+    "pregunta": "¿A qué orgánulo se le considera la central energética de la célula?",
+    "respuesta": "A la mitocondria"
+  },
+  {
+    "pregunta": "¿Cuál es el tipo de ballena y animal más grande del planeta?",
+    "respuesta": "La ballena azul"
+  },
+  {
+    "pregunta": "¿Cuál es la fórmula química de la sal de mesa?",
+    "respuesta": "NaCl (cloruro de sodio)"
+  },
+  {
+    "pregunta": "¿Qué vitamina produce el cuerpo humano cuando está expuesto al sol?",
+    "respuesta": "Vitamina D"
+  },
+  {
+    "pregunta": "¿Qué órgano del cuerpo humano es el principal responsable de filtrar la sangre?",
+    "respuesta": "El riñón"
+  },
+  {
+    "pregunta": "¿Cuál es el componente químico principal del Sol?",
+    "respuesta": "El hidrógeno"
+  },
+  {
+    "pregunta": "¿Qué parte del cerebro controla el equilibrio y la coordinación?",
+    "respuesta": "El cerebelo"
+  },
+  {
+    "pregunta": "¿Cómo se llama el estudio de la atmósfera y el clima?",
+    "respuesta": "Meteorología"
+  },
+  {
+    "pregunta": "¿A qué temperatura son iguales las escalas Celsius y Fahrenheit?",
+    "respuesta": "-40°C"
+  },
+  {
+    "pregunta": "¿Cuál es el símbolo químico del cobre?",
+    "respuesta": "Cu"
+  },
+  {
+    "pregunta": "¿Qué gas se produce cuando un ácido reacciona con un metal?",
+    "respuesta": "Hidrógeno"
+  },
+  {
+    "pregunta": "¿Qué elemento de la tabla periódica tiene el punto de fusión más alto?",
+    "respuesta": "El tungsteno"
+  },
+  {
+    "pregunta": "¿Cuál es el componente principal del gas natural?",
+    "respuesta": "El metano"
+  },
+  {
+    "pregunta": "¿De qué elemento químico está hecho un diamante?",
+    "respuesta": "De carbono"
+  },
+  {
+    "pregunta": "¿Cuál es el único metal que es líquido a temperatura ambiente?",
+    "respuesta": "El mercurio"
+  },
+  {
+    "pregunta": "¿Qué gas se conoce popularmente como el gas de la risa?",
+    "respuesta": "El óxido nitroso"
+  },
+  {
+    "pregunta": "¿Cuál es el elemento químico más ligero de la tabla periódica?",
+    "respuesta": "El hidrógeno"
+  },
+  {
+    "pregunta": "¿A qué temperatura se encuentra aproximadamente el centro de la Tierra?",
+    "respuesta": "A 5.200° C"
+  },
+  {
+    "pregunta": "¿Quién es conocido como el padre de la física moderna?",
+    "respuesta": "Albert Einstein"
+  },
+  {
+    "pregunta": "¿Cuál es la unidad de medida de la corriente eléctrica?",
+    "respuesta": "El amperio"
+  },
+  {
+    "pregunta": "¿Qué células sanguíneas son las principales responsables de defender el cuerpo contra infecciones?",
+    "respuesta": "Los glóbulos blancos (leucocitos)"
+  },
+  {
+    "pregunta": "¿Cuál es la cadena montañosa más larga de la Tierra?",
+    "respuesta": "La cordillera Dorsal Meso-Atlántica (bajo el océano Atlántico)"
+  },
+  {
+    "pregunta": "¿De qué dos gases está compuesta principalmente la atmósfera que respiramos?",
+    "respuesta": "De nitrógeno y oxígeno"
+  },
+  {
+    "pregunta": "¿Por qué se producen las mareas de los océanos?",
+    "respuesta": "Por la atracción gravitatoria de la luna y el sol sobre el agua del mar"
+  },
+  {
+    "pregunta": "¿Cuál es el organismo vivo más grande del planeta Tierra?",
+    "respuesta": "El hongo gigantesco 'Humongous Fungus' (ubicado en Oregón)"
+  },
+  {
+    "pregunta": "¿A través de qué órgano absorben los peces el oxígeno disuelto en el agua?",
+    "respuesta": "Las branquias"
+  },
+  {
+    "pregunta": "¿Cuál es el animal terrestre más rápido del mundo?",
+    "respuesta": "El guepardo o chita"
+  },
+  {
+    "pregunta": "¿Qué animal es considerado el rey de la velocidad mundial al hacer descensos en picada en el aire?",
+    "respuesta": "El halcón peregrino"
+  },
+  {
+    "pregunta": "¿Cuál es el grupo sanguíneo más raro en los seres humanos?",
+    "respuesta": "AB negativo"
+  },
+  {
+    "pregunta": "¿Qué especie de ave pone los huevos más grandes?",
+    "respuesta": "El avestruz"
+  },
+  {
+    "pregunta": "¿Cómo se llama el hueso más largo del cuerpo humano?",
+    "respuesta": "El fémur"
+  }
+]

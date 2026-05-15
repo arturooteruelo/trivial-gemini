@@ -1,0 +1,134 @@
+.player-card {
+  background-color: var(--panel-bg);
+  border: 2px solid var(--panel-border);
+  border-radius: 12px;
+  padding: 0.5rem;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  min-width: 200px;
+  position: relative;
+}
+
+.player-card.active {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+.player-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.player-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.difficulty-select {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  padding: 0.15rem 0.25rem;
+  font-size: 0.75rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.difficulty-select:focus {
+  border-color: #3b82f6;
+}
+
+.player-token {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.player-token:hover {
+  transform: scale(1.1);
+}
+
+.player-name-input {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-color);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 0.2rem;
+  width: auto;
+  min-width: 0;
+  flex: 1;
+  max-width: 160px; /* Leave room for 6 wedges */
+}
+
+.player-name-input:hover,
+.player-name-input:focus {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: #334155;
+}
+
+.wedges-container {
+  display: flex;
+  gap: 3px;
+  justify-content: flex-end;
+  margin-top: 0;
+  flex-shrink: 0;
+}
+
+.wedge {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 1.5px solid;
+  transition: all 0.3s ease;
+  flex-shrink: 0; /* Critical: wedges must not shrink */
+}
+
+.wedge.empty {
+  opacity: 0.3;
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.remove-player-btn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 22px;
+  height: 22px;
+  background-color: #ef4444;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  line-height: 1;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  transition: all 0.2s;
+  z-index: 20;
+  padding: 0;
+}
+
+.remove-player-btn:hover {
+  transform: scale(1.1);
+  background-color: #dc2626;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}

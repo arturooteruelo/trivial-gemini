@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Cómo se llama el polígono que tiene 3 lados y 3 vértices?",
+    "respuesta": "Triángulo"
+  },
+  {
+    "pregunta": "¿Cómo se llama el polígono que tiene 4 lados y 4 vértices?",
+    "respuesta": "Cuadrado o cuadrilátero"
+  },
+  {
+    "pregunta": "¿Cómo se llama el polígono que tiene 5 lados y 5 vértices?",
+    "respuesta": "Pentágono"
+  },
+  {
+    "pregunta": "¿Cómo se llama el polígono que tiene 6 lados y 6 vértices?",
+    "respuesta": "Hexágono"
+  },
+  {
+    "pregunta": "¿Qué es el perímetro de un polígono?",
+    "respuesta": "Es la suma de lo que miden todos sus lados"
+  },
+  {
+    "pregunta": "Si un cuadrado tiene sus lados de 4 centímetros, ¿cuál es su perímetro?",
+    "respuesta": "16 centímetros"
+  },
+  {
+    "pregunta": "¿Cómo se llama el triángulo que tiene todos sus lados iguales?",
+    "respuesta": "Triángulo equilátero"
+  },
+  {
+    "pregunta": "¿Cómo se llama el triángulo que tiene todos sus lados desiguales o diferentes?",
+    "respuesta": "Triángulo escaleno"
+  },
+  {
+    "pregunta": "¿Cómo se llama el triángulo que tiene solo dos lados iguales?",
+    "respuesta": "Triángulo isósceles"
+  },
+  {
+    "pregunta": "¿Qué tres tipos de líneas rectas existen según su posición o cómo se cruzan?",
+    "respuesta": "Secantes, paralelas y perpendiculares"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las líneas rectas que están una al lado de la otra y nunca se cruzan?",
+    "respuesta": "Líneas paralelas"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las líneas rectas que se cruzan formando una cruz perfecta?",
+    "respuesta": "Líneas perpendiculares"
+  },
+  {
+    "pregunta": "Además de las líneas rectas, ¿qué otros dos tipos de líneas podemos dibujar?",
+    "respuesta": "Líneas curvas y líneas poligonales"
+  },
+  {
+    "pregunta": "¿Cuál es la diferencia entre un círculo y una circunferencia?",
+    "respuesta": "La circunferencia es la línea curva cerrada del borde y el círculo es el interior"
+  },
+  {
+    "pregunta": "Nombra dos cuerpos geométricos redondos.",
+    "respuesta": "El cilindro y la esfera"
+  },
+  {
+    "pregunta": "¿Qué cuerpo geométrico redondo tiene forma de pelota?",
+    "respuesta": "La esfera"
+  },
+  {
+    "pregunta": "¿Qué cuerpo geométrico tiene forma de lata de refresco?",
+    "respuesta": "El cilindro"
+  },
+  {
+    "pregunta": "¿Cómo se llaman los cuerpos geométricos que tienen lados planos y terminan en una punta arriba?",
+    "respuesta": "Pirámides"
+  },
+  {
+    "pregunta": "¿Cómo se llama la línea imaginaria que divide un dibujo o figura en dos partes exactamente iguales?",
+    "respuesta": "Eje de simetría"
+  },
+  {
+    "pregunta": "¿En qué unidad medirías el largo de un bolígrafo: en metros o en centímetros?",
+    "respuesta": "En centímetros"
+  },
+  {
+    "pregunta": "¿En qué unidad medirías el ancho de una piscina: en metros o en centímetros?",
+    "respuesta": "En metros"
+  },
+  {
+    "pregunta": "¿En qué medida se calcula la distancia para viajar de un pueblo a otro?",
+    "respuesta": "En kilómetros"
+  },
+  {
+    "pregunta": "¿Qué herramienta utilizamos en clase para dibujar líneas rectas y medir en centímetros?",
+    "respuesta": "La regla"
+  },
+  {
+    "pregunta": "¿Qué unidad de medida utilizamos para pesar frutas o alimentos?",
+    "respuesta": "El kilo o kilogramo"
+  },
+  {
+    "pregunta": "Si ponemos en una balanza una pieza de 1 kilo, ¿cuántas piezas de medio kilo necesitamos para igualarlo?",
+    "respuesta": "Dos piezas de medio kilo"
+  },
+  {
+    "pregunta": "¿Cuántos cuartos de kilo hay en medio kilo?",
+    "respuesta": "Dos cuartos de kilo"
+  },
+  {
+    "pregunta": "¿Cuántos cuartos de kilo se necesitan para formar 1 kilo entero?",
+    "respuesta": "Cuatro cuartos de kilo"
+  },
+  {
+    "pregunta": "¿Qué instrumento utilizamos para medir la masa o peso de un objeto?",
+    "respuesta": "La báscula o balanza"
+  },
+  {
+    "pregunta": "Si tenemos un kilo de patatas y un kilo de plumas, ¿cuál de los dos pesa más?",
+    "respuesta": "Pesan lo mismo (un kilo)"
+  },
+  {
+    "pregunta": "¿Qué unidad utilizamos para medir la cantidad de líquido que cabe en una botella o recipiente?",
+    "respuesta": "El litro"
+  },
+  {
+    "pregunta": "Si quieres llenar una jarra de 1 litro, ¿cuántas botellas de medio litro necesitas?",
+    "respuesta": "Dos botellas de medio litro"
+  },
+  {
+    "pregunta": "Si bebes medio litro de agua de una botella de 1 litro, ¿cuánta agua te queda?",
+    "respuesta": "Medio litro"
+  },
+  {
+    "pregunta": "¿Cuántos minutos tiene una hora?",
+    "respuesta": "60 minutos"
+  },
+  {
+    "pregunta": "¿Cuántos minutos tiene media hora?",
+    "respuesta": "30 minutos"
+  },
+  {
+    "pregunta": "¿Cuántos minutos hay en un cuarto de hora?",
+    "respuesta": "15 minutos"
+  },
+  {
+    "pregunta": "¿Cuántos minutos en total son 2 horas?",
+    "respuesta": "120 minutos"
+  },
+  {
+    "pregunta": "¿Cuántos segundos tiene un minuto?",
+    "respuesta": "60 segundos"
+  },
+  {
+    "pregunta": "Si en un reloj de agujas la aguja grande señala el número 12, ¿qué minutos indica?",
+    "respuesta": "En punto"
+  },
+  {
+    "pregunta": "Si la aguja grande del reloj señala el número 3, ¿qué hora indicamos?",
+    "respuesta": "Y cuarto (15 minutos)"
+  },
+  {
+    "pregunta": "Si la aguja grande del reloj señala el número 6, ¿qué hora indicamos?",
+    "respuesta": "Y media (30 minutos)"
+  },
+  {
+    "pregunta": "Si la aguja grande del reloj señala el número 9, ¿qué indicamos?",
+    "respuesta": "Menos cuarto (faltan 15 minutos)"
+  },
+  {
+    "pregunta": "Si un reloj digital marca las 10:30, ¿qué hora es?",
+    "respuesta": "Las diez y media"
+  },
+  {
+    "pregunta": "¿Cuántas horas tarda la Tierra en dar una vuelta completa sobre sí misma (rotación)?",
+    "respuesta": "24 horas (un día)"
+  },
+  {
+    "pregunta": "¿Cuántos días tarda la Tierra en dar una vuelta completa alrededor del Sol (traslación)?",
+    "respuesta": "365 días y 6 horas (un año)"
+  },
+  {
+    "pregunta": "¿Cuántos días tarda la Luna en completar su órbita alrededor de la Tierra?",
+    "respuesta": "28 días"
+  },
+  {
+    "pregunta": "Nombra las cuatro estaciones del año.",
+    "respuesta": "Primavera, verano, otoño e invierno"
+  },
+  {
+    "pregunta": "¿Cuántos céntimos hay en 1 euro?",
+    "respuesta": "100 céntimos"
+  },
+  {
+    "pregunta": "Nombra tres valores diferentes de billetes de euro.",
+    "respuesta": "Billetes de 5, 10, 20, 50 euros..."
+  },
+  {
+    "pregunta": "Si compras unas gafas de buceo por 12 euros y pagas con un billete de 20 euros, ¿cuánto te devuelven?",
+    "respuesta": "8 euros"
+  },
+  {
+    "pregunta": "Si unas chanclas que valían 24 euros las rebajan a la mitad de su precio, ¿cuánto cuestan ahora?",
+    "respuesta": "12 euros"
+  }
+]

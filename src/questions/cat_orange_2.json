@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Cómo se dice el número 11 en inglés?",
+    "respuesta": "Eleven"
+  },
+  {
+    "pregunta": "¿Cómo se dice el número 20 en inglés?",
+    "respuesta": "Twenty"
+  },
+  {
+    "pregunta": "¿Cómo se pregunta de qué color es algo en inglés?",
+    "respuesta": "What colour is it?"
+  },
+  {
+    "pregunta": "Traduce al inglés: '¿Puedes montar en bici?'",
+    "respuesta": "Can you ride a bike?"
+  },
+  {
+    "pregunta": "Traduce al español la respuesta corta: 'Yes, I can'",
+    "respuesta": "Sí, sí puedo"
+  },
+  {
+    "pregunta": "¿Cuáles son los tres primeros meses del año en inglés?",
+    "respuesta": "January, February, March"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'nadar' o 'natación' en inglés?",
+    "respuesta": "Swimming"
+  },
+  {
+    "pregunta": "Si alguien te pregunta 'Do you play baseball?', ¿cómo respondes que sí en forma corta?",
+    "respuesta": "Yes, I do"
+  },
+  {
+    "pregunta": "Si te preguntan 'Do you play tennis?', ¿cómo respondes que no en forma corta?",
+    "respuesta": "No, I don't"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'casco' en inglés?",
+    "respuesta": "Helmet"
+  },
+  {
+    "pregunta": "Traduce al español la palabra: 'racket'",
+    "respuesta": "Raqueta"
+  },
+  {
+    "pregunta": "¿Qué significan las palabras 'knee pads' y 'elbow pads'?",
+    "respuesta": "Rodilleras y coderas"
+  },
+  {
+    "pregunta": "Traduce la frase: 'I go swimming on Tuesdays'",
+    "respuesta": "Voy a nadar los martes"
+  },
+  {
+    "pregunta": "¿Cómo se pregunta qué tiempo hace en inglés?",
+    "respuesta": "What's the weather like?"
+  },
+  {
+    "pregunta": "¿Cómo se responde en inglés que hace sol?",
+    "respuesta": "It's sunny"
+  },
+  {
+    "pregunta": "Traduce la expresión meteorológica: 'It's rainy'",
+    "respuesta": "Está lloviendo o está lluvioso"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'hace viento' en inglés?",
+    "respuesta": "It's windy"
+  },
+  {
+    "pregunta": "¿Qué tiempo hace si decimos 'It's snowy'?",
+    "respuesta": "Está nevando"
+  },
+  {
+    "pregunta": "Nombra las cuatro estaciones del año en inglés.",
+    "respuesta": "Spring, summer, autumn, winter"
+  },
+  {
+    "pregunta": "Traduce la pregunta: 'What are you doing?'",
+    "respuesta": "¿Qué estás haciendo?"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'estoy volando una cometa' en inglés?",
+    "respuesta": "I'm flying a kite"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'oso' en inglés?",
+    "respuesta": "Bear"
+  },
+  {
+    "pregunta": "¿Qué animal es un 'swan'?",
+    "respuesta": "Un cisne"
+  },
+  {
+    "pregunta": "¿Qué significa 'fur' cuando hablamos de las características de un animal?",
+    "respuesta": "Pelo o pelaje"
+  },
+  {
+    "pregunta": "Traduce la parte del cuerpo de un ave: 'wing'",
+    "respuesta": "Ala"
+  },
+  {
+    "pregunta": "Traduce la parte del cuerpo de un ave: 'beak'",
+    "respuesta": "Pico"
+  },
+  {
+    "pregunta": "Traduce la frase: 'It has got a long tail'",
+    "respuesta": "Tiene una cola larga"
+  },
+  {
+    "pregunta": "Si te preguntan 'What time is it?' y son las nueve en punto, ¿qué respondes?",
+    "respuesta": "It's nine o'clock"
+  },
+  {
+    "pregunta": "¿Cómo se dice cocodrilo y serpiente en inglés?",
+    "respuesta": "Crocodile and snake"
+  },
+  {
+    "pregunta": "Traduce los pronombres posesivos 'his' y 'her'.",
+    "respuesta": "Su (de él) y su (de ella)"
+  },
+  {
+    "pregunta": "¿Cómo decimos 'nuestro' en inglés?",
+    "respuesta": "Our"
+  },
+  {
+    "pregunta": "Traduce al español: 'Their national sport is football'",
+    "respuesta": "Su deporte nacional (de ellos) es el fútbol"
+  },
+  {
+    "pregunta": "¿Qué fruta es una 'watermelon'?",
+    "respuesta": "Sandía"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'bosque' en inglés?",
+    "respuesta": "Forest"
+  },
+  {
+    "pregunta": "¿Qué lugar de la ciudad es la 'swimming pool'?",
+    "respuesta": "La piscina"
+  },
+  {
+    "pregunta": "Traduce la frase: 'He goes to the forest'",
+    "respuesta": "Él va al bosque"
+  },
+  {
+    "pregunta": "Traduce la frase negativa: 'He doesn't play inside on Thursdays'",
+    "respuesta": "Él no juega dentro los jueves"
+  },
+  {
+    "pregunta": "¿Qué día de la semana es 'Saturday'?",
+    "respuesta": "Sábado"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'playa' y 'jungla' en inglés?",
+    "respuesta": "Beach and jungle"
+  },
+  {
+    "pregunta": "Si lees 'There are some red insects', ¿qué significa?",
+    "respuesta": "Hay algunos insectos rojos"
+  },
+  {
+    "pregunta": "Traduce al español la frase: 'There aren't any gorillas'",
+    "respuesta": "No hay ningún gorila"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'hacer un castillo de arena' en inglés?",
+    "respuesta": "Make a sandcastle"
+  },
+  {
+    "pregunta": "¿Cómo se dice camión en inglés?",
+    "respuesta": "Lorry"
+  },
+  {
+    "pregunta": "Traduce la oración: 'What is she doing? She's driving'",
+    "respuesta": "¿Qué está haciendo? Está conduciendo"
+  },
+  {
+    "pregunta": "¿Cómo se pregunta '¿De quién son estas gafas?' en inglés?",
+    "respuesta": "Whose glasses are these?"
+  },
+  {
+    "pregunta": "Traduce los objetos tecnológicos: 'tablet' y 'headphones'",
+    "respuesta": "Tableta y auriculares"
+  },
+  {
+    "pregunta": "Traduce al español la frase en pasado: 'Yesterday, I was at the hospital'",
+    "respuesta": "Ayer, estuve en el hospital"
+  },
+  {
+    "pregunta": "Traduce al español la frase: 'Benny wasn't quiet'",
+    "respuesta": "Benny no estaba callado (o tranquilo)"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'supermercado' y 'biblioteca' en inglés?",
+    "respuesta": "Supermarket and library"
+  },
+  {
+    "pregunta": "¿Cómo se dice 'estación de tren' y 'estación de autobús' en inglés?",
+    "respuesta": "Train station and bus station"
+  }
+]

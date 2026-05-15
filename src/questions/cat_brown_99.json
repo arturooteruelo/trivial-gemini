@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Quién escribió la tragedia griega Edipo Rey?",
+    "respuesta": "Sófocles"
+  },
+  {
+    "pregunta": "¿En qué siglo se publicó Don Quijote?",
+    "respuesta": "Siglo XVII"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre de pila del Dr. Jekyll en El extraño caso del Dr. Jekyll y Mr. Hyde?",
+    "respuesta": "Henry"
+  },
+  {
+    "pregunta": "¿Qué novela de Charles Dickens comienza con la línea: 'Era el mejor de los tiempos, era el peor de los tiempos'?",
+    "respuesta": "Historia de dos ciudades"
+  },
+  {
+    "pregunta": "¿Quién es el narrador de Moby-Dick?",
+    "respuesta": "Ismael"
+  },
+  {
+    "pregunta": "¿Qué novela presenta al personaje Heathcliff?",
+    "respuesta": "Cumbres Borrascosas de Emily Brontë"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre del poema épico escrito por John Milton?",
+    "respuesta": "El paraíso perdido"
+  },
+  {
+    "pregunta": "¿Cuál es el subtítulo de Frankenstein de Mary Shelley?",
+    "respuesta": "El moderno Prometeo"
+  },
+  {
+    "pregunta": "¿Quién escribió la obra de teatro Un tranvía llamado deseo?",
+    "respuesta": "Tennessee Williams"
+  },
+  {
+    "pregunta": "¿En qué idioma se escribió originalmente Don Quijote?",
+    "respuesta": "Español"
+  },
+  {
+    "pregunta": "En Jane Eyre, ¿quién es el misterioso empleador de Jane?",
+    "respuesta": "Sr. Rochester"
+  },
+  {
+    "pregunta": "¿Cuál es el título completo de Huckleberry Finn de Mark Twain?",
+    "respuesta": "Las aventuras de Huckleberry Finn"
+  },
+  {
+    "pregunta": "¿Quién escribió la Divina Comedia?",
+    "respuesta": "Dante Alighieri"
+  },
+  {
+    "pregunta": "¿En qué novela aparece Elizabeth Bennet?",
+    "respuesta": "Orgullo y prejuicio"
+  },
+  {
+    "pregunta": "¿Cuál es el título de la segunda novela de la trilogía de El Señor de los Anillos?",
+    "respuesta": "Las dos torres"
+  },
+  {
+    "pregunta": "¿Quién es el autor de La letra escarlata?",
+    "respuesta": "Nathaniel Hawthorne"
+  },
+  {
+    "pregunta": "¿Quién es el autor de la obra satírica del siglo XVIII Cándido?",
+    "respuesta": "Voltaire"
+  },
+  {
+    "pregunta": "¿Cuál es el escenario de Cumbres Borrascosas?",
+    "respuesta": "Los páramos de Yorkshire"
+  },
+  {
+    "pregunta": "¿Qué novela rusa comienza con la línea: 'Todas las familias felices se parecen; cada familia infeliz es infeliz a su manera'?",
+    "respuesta": "Ana Karenina de León Tolstói"
+  },
+  {
+    "pregunta": "En la Divina Comedia de Dante, ¿cuál es el nombre del guía que conduce a Dante a través del Infierno?",
+    "respuesta": "Virgilio"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre del barco en La isla del tesoro?",
+    "respuesta": "La Hispaniola"
+  },
+  {
+    "pregunta": "¿Cuál es el conflicto central en La Ilíada?",
+    "respuesta": "La Guerra de Troya"
+  },
+  {
+    "pregunta": "¿Qué animal es central en la novela alegórica de Orwell Rebelión en la granja?",
+    "respuesta": "Cerdos"
+  },
+  {
+    "pregunta": "¿Qué novela cuenta la historia de Jean Valjean?",
+    "respuesta": "Los Miserables"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre real del autor conocido como Mark Twain?",
+    "respuesta": "Samuel Langhorne Clemens"
+  },
+  {
+    "pregunta": "¿Quién es el autor de La Odisea?",
+    "respuesta": "Homero"
+  },
+  {
+    "pregunta": "¿Quién es el héroe trágico en Edipo Rey?",
+    "respuesta": "Edipo"
+  },
+  {
+    "pregunta": "¿Cuál es el género de Drácula de Bram Stoker?",
+    "respuesta": "Ficción gótica"
+  },
+  {
+    "pregunta": "¿Qué novela de Charles Dickens presenta al personaje Ebenezer Scrooge?",
+    "respuesta": "Cuento de Navidad"
+  },
+  {
+    "pregunta": "¿Quién escribió Ana Karenina?",
+    "respuesta": "León Tolstói"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre del autor de Madame Bovary?",
+    "respuesta": "Gustave Flaubert"
+  },
+  {
+    "pregunta": "¿Quién escribió Los cuentos de Canterbury?",
+    "respuesta": "Geoffrey Chaucer"
+  },
+  {
+    "pregunta": "¿En qué obra aparece la línea 'Ser o no ser'?",
+    "respuesta": "Hamlet"
+  },
+  {
+    "pregunta": "¿Quién es el autor de La cabaña del tío Tom?",
+    "respuesta": "Harriet Beecher Stowe"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre del autor de Los viajes de Gulliver?",
+    "respuesta": "Jonathan Swift"
+  },
+  {
+    "pregunta": "¿Quién escribió El conde de Montecristo?",
+    "respuesta": "Alexandre Dumas"
+  },
+  {
+    "pregunta": "¿Qué obra de Shakespeare presenta al personaje Shylock?",
+    "respuesta": "El mercader de Venecia"
+  },
+  {
+    "pregunta": "¿Quién escribió El gran Gatsby?",
+    "respuesta": "F. Scott Fitzgerald"
+  },
+  {
+    "pregunta": "Nombra la novela distópica escrita por George Orwell.",
+    "respuesta": "1984"
+  },
+  {
+    "pregunta": "¿Quién es el protagonista en El guardián entre el centeno?",
+    "respuesta": "Holden Caulfield"
+  },
+  {
+    "pregunta": "¿Cuál es el tema central de De ratones y hombres?",
+    "respuesta": "El sueño americano y la amistad"
+  },
+  {
+    "pregunta": "¿Quién escribió La carretera?",
+    "respuesta": "Cormac McCarthy"
+  },
+  {
+    "pregunta": "Nombra al autor de Beloved.",
+    "respuesta": "Toni Morrison"
+  },
+  {
+    "pregunta": "¿Quién escribió Cometas en el cielo?",
+    "respuesta": "Khaled Hosseini"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre de la sociedad distópica en El cuento de la criada?",
+    "respuesta": "Gilead"
+  },
+  {
+    "pregunta": "¿Quién es el protagonista en La vida de Pi?",
+    "respuesta": "Piscine Molitor Patel (Pi)"
+  },
+  {
+    "pregunta": "¿Quién escribió Matadero cinco?",
+    "respuesta": "Kurt Vonnegut"
+  },
+  {
+    "pregunta": "¿Cuál es el escenario de Los juegos del hambre?",
+    "respuesta": "Panem"
+  },
+  {
+    "pregunta": "¿Qué escritor estadounidense escribió La broma infinita?",
+    "respuesta": "David Foster Wallace"
+  },
+  {
+    "pregunta": "¿Quién es el autor de Tokio blues?",
+    "respuesta": "Haruki Murakami"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Cómo se lee el número 435.900?",
+    "respuesta": "Cuatrocientos treinta y cinco mil novecientos"
+  },
+  {
+    "pregunta": "¿A qué número equivale la suma 4 centenas de millar + 3 decenas de millar + 5 unidades de millar + 9 centenas?",
+    "respuesta": "435.900"
+  },
+  {
+    "pregunta": "¿Cómo se escribe en cifras 'cien mil'?",
+    "respuesta": "100.000"
+  },
+  {
+    "pregunta": "Descompón el número 36.821 en sus unidades correspondientes.",
+    "respuesta": "3 decenas de millar + 6 unidades de millar + 8 centenas + 2 decenas + 1 unidad"
+  },
+  {
+    "pregunta": "¿A cuántas unidades equivale 1 unidad de millón?",
+    "respuesta": "A 1.000.000 unidades"
+  },
+  {
+    "pregunta": "Aproxima el número 56 a la decena más próxima.",
+    "respuesta": "60"
+  },
+  {
+    "pregunta": "Aproxima el número 429 a la centena más próxima.",
+    "respuesta": "400"
+  },
+  {
+    "pregunta": "Aproxima el número 1.537 al millar más próximo.",
+    "respuesta": "2.000"
+  },
+  {
+    "pregunta": "¿Cómo se escribe el número 6 en números romanos?",
+    "respuesta": "VI"
+  },
+  {
+    "pregunta": "¿Qué número representa la letra L en números romanos?",
+    "respuesta": "50"
+  },
+  {
+    "pregunta": "¿Qué año representa MMXC en números romanos?",
+    "respuesta": "2090"
+  },
+  {
+    "pregunta": "Calcula mentalmente: 26 + 40.",
+    "respuesta": "66"
+  },
+  {
+    "pregunta": "Calcula mentalmente la resta: 86 - 20.",
+    "respuesta": "66"
+  },
+  {
+    "pregunta": "¿Cuánto es la suma de 6.520 + 3.000?",
+    "respuesta": "9.520"
+  },
+  {
+    "pregunta": "Calcula la resta: 3.419 - 2.000.",
+    "respuesta": "1.419"
+  },
+  {
+    "pregunta": "Multiplica: 214 x 2.",
+    "respuesta": "428"
+  },
+  {
+    "pregunta": "¿Cuánto es 302 x 3?",
+    "respuesta": "906"
+  },
+  {
+    "pregunta": "Resuelve la división: 309 : 2. ¿Cuál es el cociente y el resto?",
+    "respuesta": "Cociente 154 y resto 1"
+  },
+  {
+    "pregunta": "¿Cuánto es 816 : 4?",
+    "respuesta": "204"
+  },
+  {
+    "pregunta": "¿Cómo se expresa en forma de potencia el producto 3 x 3 x 3 x 3 x 3?",
+    "respuesta": "3 elevado a 5"
+  },
+  {
+    "pregunta": "¿Cuáles son las dos partes principales que forman una potencia?",
+    "respuesta": "La base y el exponente"
+  },
+  {
+    "pregunta": "¿Qué indica el exponente en una potencia?",
+    "respuesta": "El número de veces que se repite el factor (la base)"
+  },
+  {
+    "pregunta": "¿Cómo se lee la potencia de un número elevado a 2 (ej. 4²)?",
+    "respuesta": "Al cuadrado (ej. cuatro al cuadrado)"
+  },
+  {
+    "pregunta": "Calcula el valor de la potencia 5 al cubo (5 x 5 x 5).",
+    "respuesta": "125"
+  },
+  {
+    "pregunta": "Escribe en forma de producto la potencia 6 al cuadrado.",
+    "respuesta": "6 x 6"
+  },
+  {
+    "pregunta": "¿Qué es un número mixto?",
+    "respuesta": "Un número formado por un número natural y una fracción"
+  },
+  {
+    "pregunta": "Suma las fracciones con igual denominador: 3/15 + 12/15.",
+    "respuesta": "15/15 (que equivale a 1)"
+  },
+  {
+    "pregunta": "Resta estas fracciones con igual denominador: 6/12 - 2/12.",
+    "respuesta": "4/12"
+  },
+  {
+    "pregunta": "¿Cuánto es 2/5 de 30?",
+    "respuesta": "12"
+  },
+  {
+    "pregunta": "Halla la fracción de esta cantidad: 7/8 de 32.",
+    "respuesta": "28"
+  },
+  {
+    "pregunta": "Suma las siguientes fracciones: 1/4 + 6/4.",
+    "respuesta": "7/4"
+  },
+  {
+    "pregunta": "Resta las siguientes fracciones: 4/7 - 2/7.",
+    "respuesta": "2/7"
+  },
+  {
+    "pregunta": "Transforma el número decimal 0,7 en fracción.",
+    "respuesta": "7/10"
+  },
+  {
+    "pregunta": "Transforma el número decimal 0,004 en fracción.",
+    "respuesta": "4/1.000"
+  },
+  {
+    "pregunta": "Convierte la fracción 23/100 en número decimal.",
+    "respuesta": "0,23"
+  },
+  {
+    "pregunta": "¿Qué valor posicional tiene el 6 en el número decimal 4,567?",
+    "respuesta": "6 centésimas (6 c)"
+  },
+  {
+    "pregunta": "Compara 5,5 y 5,25. ¿Cuál de los dos es mayor?",
+    "respuesta": "5,5"
+  },
+  {
+    "pregunta": "Multiplica por la unidad seguida de ceros: 1.335 x 10.",
+    "respuesta": "13.350"
+  },
+  {
+    "pregunta": "Calcula la siguiente multiplicación: 54 x 10.000.",
+    "respuesta": "540.000"
+  },
+  {
+    "pregunta": "Divide entre la unidad seguida de ceros: 15.000 : 3.000.",
+    "respuesta": "5"
+  },
+  {
+    "pregunta": "Calcula mentalmente: 70 x 5.",
+    "respuesta": "350"
+  },
+  {
+    "pregunta": "Realiza la división exacta: 500.000 : 500.",
+    "respuesta": "1.000"
+  },
+  {
+    "pregunta": "Aplica el orden de las operaciones y resuelve: 4 + 4 x 5 + 1.",
+    "respuesta": "25"
+  },
+  {
+    "pregunta": "Resuelve teniendo en cuenta el orden de las operaciones y el paréntesis: (5 + 3) x 8.",
+    "respuesta": "64"
+  },
+  {
+    "pregunta": "Suma estos números decimales: 456,7 + 321,9.",
+    "respuesta": "778,6"
+  },
+  {
+    "pregunta": "Resta estos números decimales: 890,9 - 432,7.",
+    "respuesta": "458,2"
+  },
+  {
+    "pregunta": "Multiplica este número decimal por la unidad seguida de ceros: 2,3 x 10.",
+    "respuesta": "23"
+  },
+  {
+    "pregunta": "Divide este número decimal entre la unidad seguida de ceros: 2,8 : 10.",
+    "respuesta": "0,28"
+  },
+  {
+    "pregunta": "Calcula la siguiente multiplicación: 12,5 x 5.",
+    "respuesta": "62,5"
+  },
+  {
+    "pregunta": "Realiza la multiplicación de decimales: 5,6 x 100.",
+    "respuesta": "560"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Cuántos años forman un lustro?",
+    "respuesta": "5 años"
+  },
+  {
+    "pregunta": "¿Cuántos años forman una década?",
+    "respuesta": "10 años"
+  },
+  {
+    "pregunta": "¿Cuántos años forman un siglo?",
+    "respuesta": "100 años"
+  },
+  {
+    "pregunta": "¿Cuántos años forman un milenio?",
+    "respuesta": "1.000 años"
+  },
+  {
+    "pregunta": "¿A cuántos minutos equivale media hora?",
+    "respuesta": "30 minutos"
+  },
+  {
+    "pregunta": "¿A cuántos minutos equivale un cuarto de hora?",
+    "respuesta": "15 minutos"
+  },
+  {
+    "pregunta": "¿A cuántos minutos equivalen una hora y media?",
+    "respuesta": "90 minutos"
+  },
+  {
+    "pregunta": "¿Cuántos céntimos hay en 1 euro?",
+    "respuesta": "100 céntimos"
+  },
+  {
+    "pregunta": "¿Cuántos metros hay en un kilómetro (km)?",
+    "respuesta": "1.000 metros"
+  },
+  {
+    "pregunta": "¿Cuántos milímetros (mm) hay en un centímetro (cm)?",
+    "respuesta": "10 milímetros"
+  },
+  {
+    "pregunta": "¿Qué unidad de longitud utilizarías para medir la distancia entre dos ciudades?",
+    "respuesta": "El kilómetro"
+  },
+  {
+    "pregunta": "¿Qué unidad de longitud utilizarías para medir la punta de un lapicero?",
+    "respuesta": "El milímetro"
+  },
+  {
+    "pregunta": "¿Cuántos gramos (g) hay en un kilogramo (kg)?",
+    "respuesta": "1.000 gramos"
+  },
+  {
+    "pregunta": "¿Cuántos miligramos (mg) hay en un gramo (g)?",
+    "respuesta": "1.000 miligramos"
+  },
+  {
+    "pregunta": "¿Qué unidad de capacidad utilizarías para medir el contenido de una botella de agua?",
+    "respuesta": "El litro, el decilitro o el centilitro"
+  },
+  {
+    "pregunta": "¿Qué tipo de líneas rectas son aquellas que nunca se cortan por mucho que se prolonguen?",
+    "respuesta": "Líneas paralelas"
+  },
+  {
+    "pregunta": "¿Qué tipo de líneas rectas son las que se cortan en un solo punto?",
+    "respuesta": "Líneas secantes"
+  },
+  {
+    "pregunta": "¿Cómo se llaman las rectas secantes que al cortarse forman una cruz perfecta o cuatro ángulos iguales?",
+    "respuesta": "Líneas perpendiculares"
+  },
+  {
+    "pregunta": "¿Cómo se llama el ángulo que mide exactamente 90 grados?",
+    "respuesta": "Ángulo recto"
+  },
+  {
+    "pregunta": "¿Cómo se llama el ángulo que mide menos que un ángulo recto?",
+    "respuesta": "Ángulo agudo"
+  },
+  {
+    "pregunta": "¿Cómo se llama el ángulo que mide más que un ángulo recto y menos que un llano?",
+    "respuesta": "Ángulo obtuso"
+  },
+  {
+    "pregunta": "¿A cuántos grados equivale dar media vuelta sobre ti mismo (un ángulo llano)?",
+    "respuesta": "180 grados"
+  },
+  {
+    "pregunta": "¿A cuántos grados equivale un giro o vuelta completa sobre ti mismo?",
+    "respuesta": "360 grados"
+  },
+  {
+    "pregunta": "¿Cómo se llama el movimiento que consiste en deslizar una figura en una cuadrícula sin cambiar su tamaño ni girarla?",
+    "respuesta": "Traslación"
+  },
+  {
+    "pregunta": "¿Cómo se llama el movimiento que consiste en rotar una figura alrededor de un punto?",
+    "respuesta": "Giro"
+  },
+  {
+    "pregunta": "¿Qué tipo de simetría produce un efecto de reflejo como en un espejo?",
+    "respuesta": "Simetría especular o axial"
+  },
+  {
+    "pregunta": "¿Qué es el perímetro de un polígono?",
+    "respuesta": "La suma de las medidas de todos sus lados"
+  },
+  {
+    "pregunta": "¿Qué característica tiene que cumplir un polígono para ser regular?",
+    "respuesta": "Tener todos sus lados y todos sus ángulos iguales"
+  },
+  {
+    "pregunta": "¿Cómo se llama el triángulo que tiene sus tres lados iguales?",
+    "respuesta": "Triángulo equilátero"
+  },
+  {
+    "pregunta": "¿Cómo se llama el triángulo que tiene solo dos lados iguales?",
+    "respuesta": "Triángulo isósceles"
+  },
+  {
+    "pregunta": "¿Cómo se llama el triángulo que tiene todos sus lados desiguales?",
+    "respuesta": "Triángulo escaleno"
+  },
+  {
+    "pregunta": "¿Cómo se llama el polígono que tiene 5 lados?",
+    "respuesta": "Pentágono"
+  },
+  {
+    "pregunta": "¿Cómo se llama el polígono que tiene 6 lados?",
+    "respuesta": "Hexágono"
+  },
+  {
+    "pregunta": "¿Qué es un paralelogramo?",
+    "respuesta": "Un cuadrilátero que tiene los lados paralelos dos a dos"
+  },
+  {
+    "pregunta": "¿Cómo se llama el paralelogramo que tiene 4 lados iguales y 4 ángulos rectos?",
+    "respuesta": "Cuadrado"
+  },
+  {
+    "pregunta": "¿Cómo se llama el paralelogramo que tiene lados iguales dos a dos y 4 ángulos rectos?",
+    "respuesta": "Rectángulo"
+  },
+  {
+    "pregunta": "¿Cómo se llama el cuadrilátero que tiene solamente dos lados paralelos?",
+    "respuesta": "Trapecio"
+  },
+  {
+    "pregunta": "¿Cómo se llama el cuadrilátero que no tiene ningún lado paralelo?",
+    "respuesta": "Trapezoide"
+  },
+  {
+    "pregunta": "¿Qué es una circunferencia?",
+    "respuesta": "Una línea curva cerrada que tiene todos sus puntos a la misma distancia del centro"
+  },
+  {
+    "pregunta": "¿Qué es un círculo?",
+    "respuesta": "La figura plana formada por una circunferencia y su interior"
+  },
+  {
+    "pregunta": "¿Cómo se llama la recta que corta a una circunferencia en dos puntos?",
+    "respuesta": "Recta secante"
+  },
+  {
+    "pregunta": "¿Cómo se llama la recta que toca a una circunferencia en un solo punto?",
+    "respuesta": "Recta tangente"
+  },
+  {
+    "pregunta": "¿Cómo se llama la recta que no toca a la circunferencia en ningún punto?",
+    "respuesta": "Recta exterior"
+  },
+  {
+    "pregunta": "¿Qué son los poliedros?",
+    "respuesta": "Cuerpos geométricos cuyas caras son todas polígonos planos"
+  },
+  {
+    "pregunta": "¿Qué tipo de poliedro tiene dos bases iguales y paralelas, y sus caras laterales son paralelogramos?",
+    "respuesta": "El prisma"
+  },
+  {
+    "pregunta": "¿Qué poliedro tiene una sola base y sus caras laterales son triángulos que se unen en un vértice o cúspide?",
+    "respuesta": "La pirámide"
+  },
+  {
+    "pregunta": "Nombra los tres principales cuerpos redondos.",
+    "respuesta": "El cilindro, el cono y la esfera"
+  },
+  {
+    "pregunta": "¿Qué cuerpo redondo tiene dos bases iguales que son círculos y una superficie lateral curva?",
+    "respuesta": "El cilindro"
+  },
+  {
+    "pregunta": "¿Qué cuerpo redondo tiene una sola base que es un círculo y una superficie lateral curva que acaba en un vértice?",
+    "respuesta": "El cono"
+  },
+  {
+    "pregunta": "¿Qué cuerpo redondo tiene una única superficie curva y ninguna base plana?",
+    "respuesta": "La esfera"
+  }
+]

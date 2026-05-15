@@ -1,0 +1,202 @@
+[
+  {
+    "pregunta": "¿Qué es comunicarse?",
+    "respuesta": "Compartir información"
+  },
+  {
+    "pregunta": "¿Cuáles son los elementos que intervienen en la comunicación?",
+    "respuesta": "Mensaje, emisor, receptor, canal, código y contexto"
+  },
+  {
+    "pregunta": "¿Qué papel hace el emisor en la comunicación?",
+    "respuesta": "Es la persona que transmite el mensaje"
+  },
+  {
+    "pregunta": "¿Qué es el canal en la comunicación?",
+    "respuesta": "El medio a través del cual se transmite el mensaje (aire, papel, internet...)"
+  },
+  {
+    "pregunta": "¿Qué es un texto expositivo?",
+    "respuesta": "Un texto que sirve para explicar un tema de una manera clara y ordenada"
+  },
+  {
+    "pregunta": "¿Qué obra de consulta reúne textos expositivos ordenados alfabéticamente sobre diversos temas?",
+    "respuesta": "La enciclopedia"
+  },
+  {
+    "pregunta": "¿Cuáles son las tres partes que debe tener una exposición oral?",
+    "respuesta": "Introducción, desarrollo y conclusión"
+  },
+  {
+    "pregunta": "¿Qué significa describir?",
+    "respuesta": "Decir cómo es una persona, un animal, un objeto o un lugar"
+  },
+  {
+    "pregunta": "¿Qué dos tipos de características se explican al describir a una persona?",
+    "respuesta": "Sus características físicas y sus rasgos psicológicos (personalidad)"
+  },
+  {
+    "pregunta": "¿Qué es un resumen?",
+    "respuesta": "Contar con el menor número de palabras posible las ideas principales de un texto"
+  },
+  {
+    "pregunta": "¿Cuáles son las tres partes principales de un relato o narración?",
+    "respuesta": "Comienzo, nudo y desenlace"
+  },
+  {
+    "pregunta": "¿Qué se presenta en el comienzo de un relato?",
+    "respuesta": "Se presenta a los personajes, el tiempo y el lugar en el que ocurren los hechos"
+  },
+  {
+    "pregunta": "¿Qué se cuenta en el nudo de un relato?",
+    "respuesta": "El conflicto o el problema y las acciones de los personajes"
+  },
+  {
+    "pregunta": "¿Qué se cuenta en el desenlace de un relato?",
+    "respuesta": "La situación final en la que se resuelve el conflicto o problema"
+  },
+  {
+    "pregunta": "¿En qué dos grandes grupos se dividen los personajes de una narración?",
+    "respuesta": "En personajes principales y secundarios"
+  },
+  {
+    "pregunta": "¿Qué dos personajes principales hay en una narración?",
+    "respuesta": "El protagonista (el más importante) y el antagonista (el que se opone a él)"
+  },
+  {
+    "pregunta": "¿Qué son los cuentos tradicionales?",
+    "respuesta": "Narraciones breves de historias fantásticas que se han transmitido oralmente de generación en generación"
+  },
+  {
+    "pregunta": "¿Qué son las leyendas?",
+    "respuesta": "Relatos de sucesos extraordinarios a partir de un hecho real o fabuloso que se han transmitido de forma oral"
+  },
+  {
+    "pregunta": "¿Qué son los mitos?",
+    "respuesta": "Relatos muy antiguos protagonizados por dioses, héroes o animales fantásticos para explicar el origen del mundo"
+  },
+  {
+    "pregunta": "¿Qué es una autobiografía?",
+    "respuesta": "El relato de la vida de una persona contado por ella misma, es decir, el narrador y el protagonista son la misma persona"
+  },
+  {
+    "pregunta": "¿Cuáles son las tres grandes categorías o géneros literarios?",
+    "respuesta": "Narrativa, poesía y teatro"
+  },
+  {
+    "pregunta": "¿A qué género literario pertenecen las novelas y los cuentos?",
+    "respuesta": "Al género narrativo"
+  },
+  {
+    "pregunta": "¿Qué género literario se suele escribir en verso y se caracteriza por su musicalidad?",
+    "respuesta": "La poesía"
+  },
+  {
+    "pregunta": "¿Qué son las estrofas en un poema?",
+    "respuesta": "Los grupos en los que se organizan o dividen los versos"
+  },
+  {
+    "pregunta": "¿Qué es la rima consonante?",
+    "respuesta": "Cuando se repiten todos los sonidos (vocales y consonantes) al final de los versos"
+  },
+  {
+    "pregunta": "¿Qué es la rima asonante?",
+    "respuesta": "Cuando solo se repiten los sonidos vocálicos al final de los versos"
+  },
+  {
+    "pregunta": "¿Cómo se llaman los versos que tienen 8 sílabas o menos?",
+    "respuesta": "Versos de arte menor"
+  },
+  {
+    "pregunta": "¿Cómo se llaman los versos que tienen más de 8 sílabas?",
+    "respuesta": "Versos de arte mayor"
+  },
+  {
+    "pregunta": "¿Qué es un caligrama?",
+    "respuesta": "Una poesía en la que el texto forma un dibujo relacionado con el tema del que trata"
+  },
+  {
+    "pregunta": "¿Qué significa declamar una poesía?",
+    "respuesta": "Recitar sus versos con la entonación y el ritmo adecuados"
+  },
+  {
+    "pregunta": "¿En qué consiste el género teatral?",
+    "respuesta": "En obras donde los personajes cuentan una historia a través de diálogos y la representan ante un público"
+  },
+  {
+    "pregunta": "¿En qué se diferencia el diálogo en estilo directo del estilo indirecto?",
+    "respuesta": "En el estilo directo los personajes hablan directamente y se señala con una raya (—); en el indirecto, el narrador cuenta lo que dicen"
+  },
+  {
+    "pregunta": "En un texto teatral, ¿para qué sirven las acotaciones escritas entre paréntesis?",
+    "respuesta": "Para indicar a los actores el tono de voz, el decorado, los gestos o los movimientos"
+  },
+  {
+    "pregunta": "¿Qué es un cómic?",
+    "respuesta": "Una narración contada a través de dibujos y palabras dividida en viñetas"
+  },
+  {
+    "pregunta": "¿Para qué sirven los bocadillos en un cómic?",
+    "respuesta": "Para escribir las palabras que dicen o piensan los personajes"
+  },
+  {
+    "pregunta": "¿Qué indican las líneas de movimiento en una viñeta de cómic?",
+    "respuesta": "Expresan acciones o el movimiento de los personajes u objetos"
+  },
+  {
+    "pregunta": "¿Qué tipo de texto es una noticia?",
+    "respuesta": "Un texto periodístico que informa de un acontecimiento que ha ocurrido recientemente"
+  },
+  {
+    "pregunta": "¿Cuáles son las tres partes de una noticia?",
+    "respuesta": "Titular, entradilla y cuerpo"
+  },
+  {
+    "pregunta": "¿A qué preguntas básicas debe responder la información de una noticia?",
+    "respuesta": "Qué ha ocurrido, cuándo, dónde, cómo, por qué y a quién"
+  },
+  {
+    "pregunta": "¿Qué es una entrevista?",
+    "respuesta": "Un texto periodístico que muestra una conversación en la que una persona plantea preguntas a otra"
+  },
+  {
+    "pregunta": "¿Qué es una reseña cultural?",
+    "respuesta": "Un texto breve que informa sobre una obra cultural (libro, teatro, película...) dando la opinión sobre ella"
+  },
+  {
+    "pregunta": "¿Qué es un cartel publicitario?",
+    "respuesta": "Una combinación de textos e imágenes con el objetivo de informar y convencer a la vez"
+  },
+  {
+    "pregunta": "¿Qué elementos principales tiene un cartel publicitario?",
+    "respuesta": "Imagen, eslogan, textos y logo"
+  },
+  {
+    "pregunta": "¿Qué es el eslogan de un anuncio?",
+    "respuesta": "Un texto breve y fácil de recordar que se utiliza para llamar la atención"
+  },
+  {
+    "pregunta": "¿En qué consiste el recurso literario llamado personificación?",
+    "respuesta": "En atribuir rasgos o acciones humanas a los objetos o a los animales"
+  },
+  {
+    "pregunta": "¿Qué recurso literario utiliza una exageración, como por ejemplo 'morirse de risa'?",
+    "respuesta": "La hipérbole"
+  },
+  {
+    "pregunta": "¿Qué tipo de lenguaje utilizamos en situaciones cotidianas y con personas de confianza?",
+    "respuesta": "El lenguaje coloquial"
+  },
+  {
+    "pregunta": "¿Qué tipo de lenguaje usamos en situaciones más serias y con personas que no conocemos?",
+    "respuesta": "El lenguaje formal"
+  },
+  {
+    "pregunta": "En un texto, ¿para qué sirven palabras conectores como 'además', 'sin embargo' o 'finalmente'?",
+    "respuesta": "Para relacionar las oraciones y los párrafos, de forma que el texto esté cohesionado"
+  },
+  {
+    "pregunta": "¿Qué son las onomatopeyas?",
+    "respuesta": "Palabras que reproducen o imitan sonidos, como por ejemplo '¡shhh!' o '¡BLAM!'"
+  }
+]
