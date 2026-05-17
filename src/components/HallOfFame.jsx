@@ -1,13 +1,34 @@
 import React from 'react';
 
-function HallOfFame({ allDBPlayers, onClose }) {
+function HallOfFame({ allDBPlayers, onClose, onPlayerClick }) {
   return (
     <div className="win-overlay" onClick={onClose}>
       <div className="win-content" onClick={e => e.stopPropagation()} style={{ maxWidth: '800px', width: '90%', maxHeight: '85vh', overflowY: 'auto' }}>
         <h2 style={{ color: 'white', textAlign: 'center', fontSize: '2.5rem', marginBottom: '2rem' }}>Hall of Fame 🏆</h2>
         <div style={{ display: 'grid', gap: '1rem' }}>
           {[...allDBPlayers].sort((a, b) => (b.coins || 0) - (a.coins || 0)).map((p, idx) => (
-            <div key={p.id} className="game-card" style={{ cursor: 'default', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: '1.5rem', padding: '1rem 2rem' }}>
+            <div 
+              key={p.id} 
+              className="game-card" 
+              onClick={() => onPlayerClick && onPlayerClick(p)}
+              style={{ 
+                cursor: 'pointer', 
+                display: 'flex', 
+                flexDirection: 'row', 
+                alignItems: 'center', 
+                gap: '1.5rem', 
+                padding: '1rem 2rem',
+                transition: 'all 0.2s ease-in-out'
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.transform = 'translateY(-2px)';
+                e.currentTarget.style.borderColor = `var(--player-${p.color})`;
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.transform = 'none';
+                e.currentTarget.style.borderColor = 'var(--panel-border)';
+              }}
+            >
               <div style={{ fontSize: '1.5rem', fontWeight: 'bold', color: idx === 0 ? 'gold' : idx === 1 ? 'silver' : idx === 2 ? '#cd7f32' : '#64748b', width: '30px' }}>
                 #{idx + 1}
               </div>
@@ -18,7 +39,12 @@ function HallOfFame({ allDBPlayers, onClose }) {
                   height: '60px', 
                   backgroundColor: `var(--player-${p.color})`,
                   backgroundImage: p.avatar_url ? `url(${p.avatar_url})` : 'none',
-                  margin: 0
+                  backgroundSize: 'cover',
+                  backgroundPosition: 'center',
+                  borderRadius: '50%',
+                  border: `3px solid var(--player-${p.color})`,
+                  margin: 0,
+                  flexShrink: 0
                 }}
               ></div>
               <div style={{ flex: 1 }}>

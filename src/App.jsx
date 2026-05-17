@@ -20,6 +20,7 @@ import SettingsModal from './components/SettingsModal';
 import HallOfFame from './components/HallOfFame';
 import WinnerAnnouncement from './components/WinnerAnnouncement';
 import FinalLeaderboard from './components/FinalLeaderboard';
+import DuelSelectionModal from './components/DuelSelectionModal';
 import FlyingCoin from './components/FlyingCoin';
 
 import './App.css';
@@ -53,9 +54,9 @@ function App() {
   const {
     players, setPlayers, turnIndex, diceRoll, reachableSpaces, activeQuestion, setActiveQuestion,
     currentWinner, setCurrentWinner, leaderboard, setLeaderboard, devMode, setDevMode,
-    currentGameId, setCurrentGameId, isRolling, setIsRolling, allDBPlayers, savedGames, gamesLoading,
-    flyingCoins, setFlyingCoins, fetchGames, fetchAllDBPlayers, handleSaveGame, handleLoadGame,
-    nextTurn, handleRoll, handleSpaceClick, handleCorrect, handleIncorrect, resetGame, syncPlayerStats
+    currentGameId, setCurrentGameId, started, setStarted, isRolling, setIsRolling, allDBPlayers, savedGames, gamesLoading,
+    duelState, flyingCoins, setFlyingCoins, fetchGames, fetchAllDBPlayers, handleSaveGame, handleLoadGame,
+    nextTurn, handleRoll, handleSpaceClick, handleCorrect, handleIncorrect, startDuel, resetGame, syncPlayerStats
   } = useGameState(isAdmin, showToast, globalOptions, setGlobalOptions);
 
   // --- Effects ---
@@ -91,7 +92,9 @@ function App() {
     };
 
     if (isAdmin) {
-      const { error } = await supabase.from('players').insert(newPlayer);
+      // Exclude session-only properties that aren't columns in the persistent db table
+      const { wedges, position, ...dbPlayer } = newPlayer;
+      const { error } = await supabase.from('players').insert(dbPlayer);
       if (error) return alert("DB Error: " + error.message);
       fetchAllDBPlayers();
     }
@@ -151,6 +154,15 @@ function App() {
         isHome={showStartScreen}
         onNewGame={handleNewGameClick}
         onSaveGame={() => handleSaveGame(false)}
+        onExitGame={() => {
+          if (players.length > 0) {
+            if (!window.confirm("Are you sure you want to exit? Any unsaved progress since your last save will be lost.")) {
+              return;
+            }
+          }
+          resetGame();
+          setShowStartScreen(true);
+        }}
         isGameActive={players.length > 0}
         onShowSettings={() => setShowSettings(true)}
         onShowPlayerStats={() => setShowPlayersStats(true)}
@@ -170,13 +182,17 @@ function App() {
                 {activeQuestion && (
                   <div style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', zIndex: 100 }}>
                     <QuestionCard 
+                      key={`${activeQuestion.duelPlayerId || 'normal'}-${activeQuestion.questionObj?.pregunta}`}
                       {...activeQuestion}
                       onCorrect={handleCorrect}
                       onIncorrect={handleIncorrect}
                       failOnTimeout={globalOptions.failOnTimeout}
                       questionTimeout={globalOptions.questionTimeout}
-                      playerCoins={players[turnIndex]?.coins || 0}
+                      playerCoins={players[activeQuestion.isDuel ? players.findIndex(p => p.id === activeQuestion.duelPlayerId) : turnIndex]?.coins || 0}
+                      isDuel={activeQuestion.isDuel}
+                      duelPlayerName={activeQuestion.isDuel ? players.find(p => p.id === activeQuestion.duelPlayerId)?.name : null}
                       onSkip={() => {
+                        if (activeQuestion.isDuel) return false;
                         const cost = 250;
                         if (players[turnIndex].coins < cost) return false;
                         setPlayers(prev => prev.map((p, i) => i === turnIndex ? { ...p, coins: p.coins - cost } : p));
@@ -196,6 +212,7 @@ function App() {
               <div className="ui-section">
                 <PlayerUI 
                   players={players} turnIndex={turnIndex} devMode={devMode}
+                  started={started}
                   onDifficultyChange={(id, diff) => setPlayers(prev => prev.map(p => p.id === id ? { ...p, difficulty: diff } : p))} 
                   onNameChange={(id, name) => setPlayers(prev => prev.map(p => p.id === id ? { ...p, name } : p))}
                   onRemovePlayer={(id) => {
@@ -226,6 +243,14 @@ function App() {
         currentWinner={currentWinner} players={players} 
         onEndGame={handleEndGame} onKeepPlaying={handleKeepPlaying} 
       />
+
+      {duelState.isActive && !activeQuestion && (
+        <DuelSelectionModal 
+          challenger={players[turnIndex]}
+          players={players}
+          onStart={startDuel}
+        />
+      )}
 
       {showFinalLeaderboard && (
         <FinalLeaderboard leaderboard={leaderboard} allDBPlayers={allDBPlayers} onReset={resetGame} />
@@ -273,7 +298,10 @@ function App() {
           player={selectedProfilePlayer} onClose={() => setSelectedProfilePlayer(null)} 
           onUpdatePlayer={async (id, updates) => {
             setPlayers(prev => prev.map(p => p.id === id ? { ...p, ...updates } : p));
-            if (isAdmin) await supabase.from('players').update(updates).eq('id', id);
+            if (isAdmin) {
+              await supabase.from('players').update(updates).eq('id', id);
+              fetchAllDBPlayers();
+            }
             setSelectedProfilePlayer(prev => prev?.id === id ? { ...prev, ...updates } : prev);
           }} 
         />
@@ -296,7 +324,13 @@ function App() {
         <FlyingCoin key={coin.id} coin={coin} onComplete={(id) => setFlyingCoins(prev => prev.filter(c => c.id !== id))} />
       ))}
 
-      {showPlayersStats && <HallOfFame allDBPlayers={allDBPlayers} onClose={() => setShowPlayersStats(false)} />}
+      {showPlayersStats && (
+        <HallOfFame 
+          allDBPlayers={allDBPlayers} 
+          onClose={() => setShowPlayersStats(false)} 
+          onPlayerClick={(player) => setSelectedProfilePlayer(player)}
+        />
+      )}
     </div>
   );
 }

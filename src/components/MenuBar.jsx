@@ -5,8 +5,7 @@ import CategoryBanner from './CategoryBanner';
 export default function MenuBar({ 
   onNewGame, 
   onSaveGame, 
-  onLoadGame, 
-  hasSavedGames, 
+  onExitGame, 
   isGameActive,
   difficulty,
   onShowSettings,
@@ -44,19 +43,22 @@ export default function MenuBar({
               <span className="icon">✨</span> New Game
             </button>
             <button 
-              className="menu-btn" 
-              onClick={onLoadGame} 
-              disabled={!hasSavedGames}
-              title={!hasSavedGames ? "No saved games found" : ""}
-            >
-              <span className="icon">📂</span> Load Game
-            </button>
-            <button 
               className="menu-btn save" 
               onClick={onSaveGame}
               disabled={!isGameActive}
             >
               <span className="icon">💾</span> Save Game
+            </button>
+            <button 
+              className="menu-btn exit" 
+              onClick={onExitGame}
+              style={{ 
+                backgroundColor: 'rgba(239, 68, 68, 0.1)', 
+                color: '#f87171', 
+                borderColor: 'rgba(239, 68, 68, 0.2)' 
+              }}
+            >
+              <span className="icon">🚪</span> Exit Game
             </button>
             <button 
               className="menu-btn settings" 

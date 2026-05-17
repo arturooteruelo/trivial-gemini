@@ -20,7 +20,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  height: calc(100vh - 100px);
+  height: calc(100vh - 150px);
   min-height: 600px;
 }
 

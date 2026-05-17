@@ -16,10 +16,18 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
   const [leaderboard, setLeaderboard] = useState([]);
   const [devMode, setDevMode] = useState(false);
   const [currentGameId, setCurrentGameId] = useState(null);
+  const [started, setStarted] = useState(false);
   const [isRolling, setIsRolling] = useState(false);
   const [allDBPlayers, setAllDBPlayers] = useState([]);
   const [savedGames, setSavedGames] = useState([]);
   const [gamesLoading, setGamesLoading] = useState(true);
+  const [duelState, setDuelState] = useState({
+    isActive: false,
+    challengerId: null,
+    opponentId: null,
+    categoryIndex: null,
+    isOpponentTurn: false
+  });
 
   const [flyingCoins, setFlyingCoins] = useState([]);
 
@@ -73,7 +81,10 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
     const gameState = {
       players_state: sessionPlayers,
       turn_index: turnIndex,
-      options_state: optionsOverride || globalOptions,
+      options_state: {
+        ...(optionsOverride || globalOptions),
+        started: started
+      },
       updated_at: new Date().toISOString()
     };
     let error;
@@ -109,6 +120,7 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
     if (game.options_state && Object.keys(game.options_state).length > 0) {
       setGlobalOptions(game.options_state);
     }
+    setStarted(true);
     setCurrentGameId(game.id);
     showToast("Game loaded! 📂");
   };
@@ -129,6 +141,7 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
   };
 
   const handleRoll = (val) => {
+    setStarted(true);
     setDiceRoll(val);
     const currentPlayer = players[turnIndex];
     const reachable = getReachableSpaces(currentPlayer.position, val);
@@ -148,7 +161,8 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
     if (specialType === 'duel') {
       setActiveQuestion(null);
       setDiceRoll(null);
-      nextTurn();
+      // Trigger Duel Selection UI instead of nextTurn()
+      setDuelState(prev => ({ ...prev, isActive: true, challengerId: players[turnIndex].id }));
       return;
     }
     const currentPlayer = players[turnIndex];
@@ -169,18 +183,50 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
     });
   };
 
+  const startDuel = (opponentId, categoryIndex) => {
+    const challenger = players[turnIndex];
+    setDuelState({
+      isActive: true,
+      challengerId: challenger.id,
+      opponentId: opponentId,
+      categoryIndex: categoryIndex,
+      isOpponentTurn: false
+    });
+    
+    // Trigger first question for challenger
+    const color = CATEGORIES[categoryIndex];
+    const questionObj = getRandomQuestion(color, challenger.difficulty || 'adult');
+    setActiveQuestion({ 
+      categoryIndex, 
+      difficulty: challenger.difficulty || 'adult',
+      questionObj,
+      isDuel: true,
+      duelPlayerId: challenger.id
+    });
+  };
+
   const handleCorrect = (secondsLeft = 0) => {
-    const currentPlayer = players[turnIndex];
+    const isDuel = activeQuestion.isDuel;
+    const duelPlayerId = activeQuestion.duelPlayerId;
     const categoryIndex = activeQuestion.categoryIndex;
-    const spaceId = currentPlayer.position;
+    
+    const targetPlayerIndex = isDuel 
+      ? players.findIndex(p => p.id === duelPlayerId)
+      : turnIndex;
+    
+    const targetPlayer = players[targetPlayerIndex];
+    if (targetPlayerIndex === -1) return;
 
     let earnedCoins = 0;
-    if (secondsLeft > 0 && !activeQuestion.isSkipped) {
+    if (isDuel) {
+      // Duel rewards: 100 for multi, 200 for single
+      earnedCoins = duelState.opponentId ? 100 : 200;
+    } else if (secondsLeft > 0 && !activeQuestion.isSkipped) {
       earnedCoins = Math.floor((secondsLeft / globalOptions.questionTimeout) * 50);
     }
 
     let winBonus = 0;
-    if (activeQuestion.isFinalQuestion) {
+    if (activeQuestion.isFinalQuestion && !isDuel) {
       const positionBonuses = [1500, 750, 300, 150, 100, 50];
       const finishPosition = (leaderboard?.length || 0) + 1;
       winBonus = positionBonuses[finishPosition - 1] || 50;
@@ -191,50 +237,126 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
       const cardEl = document.querySelector('.question-card');
       if (cardEl) {
         const rect = cardEl.getBoundingClientRect();
-        const coinId = Date.now() + Math.random();
         setFlyingCoins(prev => [...prev, {
-          id: coinId, amount: totalEarnedCoins,
+          id: Date.now() + Math.random(), amount: totalEarnedCoins,
           startX: rect.left + rect.width / 2,
           startY: rect.top + rect.height / 2,
-          targetId: currentPlayer.id
+          targetId: targetPlayer.id
         }]);
       }
     }
 
     setPlayers((prev) => {
       const newPlayers = [...prev];
-      const p = { ...newPlayers[turnIndex] };
+      const p = { ...newPlayers[targetPlayerIndex] };
       p.correct_answers = (p.correct_answers || 0) + 1;
       if (totalEarnedCoins > 0) p.coins = (p.coins || 0) + totalEarnedCoins;
-      if (activeQuestion.isFinalQuestion) {
-        setCurrentWinner(p);
-      } else if (getSpecialSpaceType(spaceId) === 'hq' && !p.wedges.includes(categoryIndex)) {
-        // Need to import isHQSpace or check special type
-        p.wedges = [...p.wedges, categoryIndex];
+      
+      if (!isDuel) {
+        if (activeQuestion.isFinalQuestion) setCurrentWinner(p);
+        else if (getSpecialSpaceType(p.position) === 'hq' && !p.wedges.includes(categoryIndex)) {
+          p.wedges = [...p.wedges, categoryIndex];
+        }
+      } else {
+        // Duel reward: Always earn wedge
+        if (!p.wedges.includes(categoryIndex)) {
+          p.wedges = [...p.wedges, categoryIndex];
+        }
       }
-      newPlayers[turnIndex] = p;
+      newPlayers[targetPlayerIndex] = p;
       return newPlayers;
     });
 
-    if (!activeQuestion.isFinalQuestion) {
+    if (isDuel) {
+      if (!duelState.isOpponentTurn && duelState.opponentId) {
+        // Switch to opponent's turn in duel
+        setDuelState(prev => ({ ...prev, isOpponentTurn: true }));
+        const opponent = players.find(p => p.id === duelState.opponentId);
+        const color = CATEGORIES[categoryIndex];
+        const questionObj = getRandomQuestion(color, opponent.difficulty || 'adult');
+        setActiveQuestion({ 
+          categoryIndex, 
+          difficulty: opponent.difficulty || 'adult',
+          questionObj,
+          isDuel: true,
+          duelPlayerId: opponent.id
+        });
+      } else {
+        // Duel finished
+        setDuelState({ isActive: false, challengerId: null, opponentId: null, categoryIndex: null, isOpponentTurn: false });
+        setActiveQuestion(null);
+        setDiceRoll(null);
+        nextTurn();
+      }
+    } else if (!activeQuestion.isFinalQuestion) {
       setActiveQuestion(null);
       setDiceRoll(null);
     }
   };
 
   const handleIncorrect = () => {
+    const isDuel = activeQuestion.isDuel;
+    const duelPlayerId = activeQuestion.duelPlayerId;
+    const categoryIndex = activeQuestion.categoryIndex;
+    
+    const targetPlayerIndex = isDuel 
+      ? players.findIndex(p => p.id === duelPlayerId)
+      : turnIndex;
+    
+    if (targetPlayerIndex === -1) return;
+
     setPlayers(prev => {
       const newPlayers = [...prev];
-      const p = { ...newPlayers[turnIndex] };
+      const p = { ...newPlayers[targetPlayerIndex] };
       p.wrong_answers = (p.wrong_answers || 0) + 1;
-      if (globalOptions.wrongAnswerPenalty > 0) {
-        p.coins = Math.max(0, (p.coins || 0) - globalOptions.wrongAnswerPenalty);
+
+      if (!isDuel) {
+        if (globalOptions.wrongAnswerPenalty > 0) {
+          p.coins = Math.max(0, (p.coins || 0) - globalOptions.wrongAnswerPenalty);
+        }
+      } else {
+        // Duel penalties
+        const hasWedge = p.wedges.includes(categoryIndex);
+        if (duelState.opponentId) {
+          // Multi-player
+          if (hasWedge) p.wedges = p.wedges.filter(w => w !== categoryIndex);
+          else p.coins = Math.max(0, (p.coins || 0) - 200);
+        } else {
+          // Single-player
+          if (hasWedge) p.wedges = p.wedges.filter(w => w !== categoryIndex);
+          p.coins = Math.max(0, (p.coins || 0) - 100);
+        }
       }
-      newPlayers[turnIndex] = p;
+      
+      newPlayers[targetPlayerIndex] = p;
       return newPlayers;
     });
-    setActiveQuestion(null);
-    nextTurn();
+
+    if (isDuel) {
+      if (!duelState.isOpponentTurn && duelState.opponentId) {
+        // Switch to opponent
+        setDuelState(prev => ({ ...prev, isOpponentTurn: true }));
+        const opponent = players.find(p => p.id === duelState.opponentId);
+        const color = CATEGORIES[categoryIndex];
+        const questionObj = getRandomQuestion(color, opponent.difficulty || 'adult');
+        setActiveQuestion({ 
+          categoryIndex, 
+          difficulty: opponent.difficulty || 'adult',
+          questionObj,
+          isDuel: true,
+          duelPlayerId: opponent.id
+        });
+      } else {
+        // Duel finished
+        setDuelState({ isActive: false, challengerId: null, opponentId: null, categoryIndex: null, isOpponentTurn: false });
+        setActiveQuestion(null);
+        setDiceRoll(null);
+        nextTurn();
+      }
+    } else {
+      setActiveQuestion(null);
+      nextTurn();
+    }
   };
 
   const resetGame = () => {
@@ -247,6 +369,7 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
     setCurrentWinner(null);
     setLeaderboard([]);
     setIsRolling(false);
+    setStarted(false);
   };
 
   return {
@@ -259,14 +382,16 @@ export function useGameState(isAdmin, showToast, globalOptions, setGlobalOptions
     leaderboard, setLeaderboard,
     devMode, setDevMode,
     currentGameId, setCurrentGameId,
+    started, setStarted,
     isRolling, setIsRolling,
     allDBPlayers, setAllDBPlayers,
     savedGames, gamesLoading,
+    duelState, setDuelState,
     flyingCoins, setFlyingCoins,
     fetchGames, fetchAllDBPlayers,
     handleSaveGame, handleLoadGame,
     nextTurn, handleRoll, handleSpaceClick,
     handleCorrect, handleIncorrect,
-    resetGame, syncPlayerStats
+    startDuel, resetGame, syncPlayerStats
   };
 }

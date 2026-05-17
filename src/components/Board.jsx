@@ -26,7 +26,7 @@ export default function Board({
 }) {
   const [devDiceValue, setDevDiceValue] = React.useState(1);
   const center = 400;
-  const radiusRim = 320;
+  const radiusRim = 360;
 
   // Helper to get exact coordinates for any space ID
   const getCoordinates = (spaceId) => {
@@ -38,7 +38,7 @@ export default function Board({
       const j = parseInt(parts[2], 10);
       const angleDeg = i * 60 - 90;
       const angleRad = (angleDeg * Math.PI) / 180;
-      const r = 92 + j * 43; // Adjusted to balance gaps between hub and rim
+      const r = 100 + j * 52; // Adjusted to balance gaps between hub and rim with new 360 radius
       return {
         cx: center + r * Math.cos(angleRad),
         cy: center + r * Math.sin(angleRad),
@@ -63,12 +63,12 @@ export default function Board({
     const { cx, cy, angleDeg } = getCoordinates(id);
     const isReachable = reachableSpaces.includes(id);
     
-    let width = 32;
-    let height = 40;
+    let width = 36;
+    let height = 46;
     
     if (spaceShape === 'hq') {
-      width = 46;
-      height = 46;
+      width = 52;
+      height = 52;
     }
 
     const renderStar = () => {
@@ -322,7 +322,7 @@ export default function Board({
   return (
     <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', width: '100%', height: '100%', maxWidth: 'none', flex: 1 }}>
       <svg viewBox="0 0 800 800" style={{ width: '100%', height: '100%', maxHeight: '90vh', filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.2))' }}>
-        <circle cx={center} cy={center} r={radiusRim + 40} fill="var(--board-bg)" stroke="var(--panel-border)" strokeWidth={8} />
+        <circle cx={center} cy={center} r={396} fill="var(--board-bg)" stroke="var(--panel-border)" strokeWidth={8} />
         
         {/* Draw connection lines */}
         {Array.from({length: 6}).map((_, i) => {

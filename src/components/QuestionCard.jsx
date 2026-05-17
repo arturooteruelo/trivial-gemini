@@ -11,7 +11,7 @@ const CATEGORY_NAMES = {
   orange: 'Sports & Hobbies / English'
 };
 
-export default function QuestionCard({ categoryIndex, difficulty, questionObj, onCorrect, onIncorrect, failOnTimeout, playerCoins, onSkip, questionTimeout = 60 }) {
+export default function QuestionCard({ categoryIndex, difficulty, questionObj, onCorrect, onIncorrect, failOnTimeout, playerCoins, onSkip, questionTimeout = 60, isDuel = false, duelPlayerName = null }) {
   const [showAnswer, setShowAnswer] = useState(false);
   const [isSkipped, setIsSkipped] = useState(false);
   const [timeLeft, setTimeLeft] = useState(questionTimeout);
@@ -21,6 +21,7 @@ export default function QuestionCard({ categoryIndex, difficulty, questionObj, o
   const canAffordSkip = playerCoins >= SKIP_COST;
 
   useEffect(() => {
+    if (isDuel) return; // No timer in Duel
     if (timeLeft <= 0 || isSkipped) {
       if (failOnTimeout && !showAnswer && !isSkipped) {
         onIncorrect();
@@ -31,7 +32,7 @@ export default function QuestionCard({ categoryIndex, difficulty, questionObj, o
       setTimeLeft(prev => prev - 1);
     }, 1000);
     return () => clearInterval(timer);
-  }, [timeLeft, failOnTimeout, onIncorrect, showAnswer, isSkipped]);
+  }, [timeLeft, failOnTimeout, onIncorrect, showAnswer, isSkipped, isDuel]);
 
   const handleInternalSkip = () => {
     if (!canAffordSkip) return;
@@ -61,12 +62,19 @@ export default function QuestionCard({ categoryIndex, difficulty, questionObj, o
       </div>
       
       <div className="qc-body">
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
-          <div style={{ flex: 1, height: '8px', backgroundColor: 'var(--panel-border)', borderRadius: '4px', overflow: 'hidden' }}>
-            <div style={{ height: '100%', width: barWidth, backgroundColor: barColor, transition: 'width 1s linear, background-color 0.5s ease' }}></div>
+        {isDuel && (
+          <div style={{ padding: '0.5rem', background: 'rgba(239, 68, 68, 0.1)', border: '1px solid var(--cat-pink)', borderRadius: '8px', marginBottom: '1rem', textAlign: 'center' }}>
+            <span style={{ color: 'white', fontWeight: 'bold', fontSize: '1.2rem' }}>⚔️ {duelPlayerName}'s Turn ⚔️</span>
           </div>
-          <span style={{ fontSize: '0.8rem', color: barColor, fontWeight: 'bold', width: '20px' }}>{isSkipped ? '—' : Math.max(0, timeLeft)}</span>
-        </div>
+        )}
+        {!isDuel && (
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
+            <div style={{ flex: 1, height: '8px', backgroundColor: 'var(--panel-border)', borderRadius: '4px', overflow: 'hidden' }}>
+              <div style={{ height: '100%', width: barWidth, backgroundColor: barColor, transition: 'width 1s linear, background-color 0.5s ease' }}></div>
+            </div>
+            <span style={{ fontSize: '0.8rem', color: barColor, fontWeight: 'bold', width: '20px' }}>{isSkipped ? '—' : Math.max(0, timeLeft)}</span>
+          </div>
+        )}
         
         <p className="qc-question">{questionText}</p>
         
@@ -78,7 +86,7 @@ export default function QuestionCard({ categoryIndex, difficulty, questionObj, o
             
             <div className="qc-actions">
               <button className="btn-correct" onClick={() => onCorrect(isSkipped ? 0 : Math.max(0, timeLeft))}>
-                {isSkipped ? 'Continue' : 'Correct (Keep Rolling)'}
+                {isSkipped ? 'Continue' : isDuel ? 'Correct' : 'Correct (Keep Rolling)'}
               </button>
               <button 
                 className="btn-incorrect" 
@@ -86,7 +94,7 @@ export default function QuestionCard({ categoryIndex, difficulty, questionObj, o
                 disabled={isSkipped}
                 style={{ opacity: isSkipped ? 0.5 : 1, cursor: isSkipped ? 'not-allowed' : 'pointer' }}
               >
-                Incorrect (Next Player)
+                {isDuel ? 'Incorrect' : 'Incorrect (Next Player)'}
               </button>
             </div>
           </div>
@@ -95,18 +103,20 @@ export default function QuestionCard({ categoryIndex, difficulty, questionObj, o
             <button className="btn-show-answer" onClick={() => setShowAnswer(true)}>
               Show Answer
             </button>
-            <button 
-              className="btn-show-answer" 
-              onClick={handleInternalSkip}
-              disabled={!canAffordSkip}
-              style={{ 
-                backgroundColor: canAffordSkip ? '#334155' : '#1e293b', 
-                fontSize: '0.9rem',
-                opacity: canAffordSkip ? 1 : 0.5
-              }}
-            >
-              Skip Question (💸 250 coins)
-            </button>
+            {!isDuel && (
+              <button 
+                className="btn-show-answer" 
+                onClick={handleInternalSkip}
+                disabled={!canAffordSkip}
+                style={{ 
+                  backgroundColor: canAffordSkip ? '#334155' : '#1e293b', 
+                  fontSize: '0.9rem',
+                  opacity: canAffordSkip ? 1 : 0.5
+                }}
+              >
+                Skip Question (💸 250 coins)
+              </button>
+            )}
           </div>
         )}
       </div>
